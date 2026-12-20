@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Particles.js
-  if (document.getElementById('particles-js')) {
+  if (document.getElementById('particles-js') && typeof particlesJS !== 'undefined') {
     particlesJS('particles-js', {
       particles: {
         number: { value: 50, density: { enable: true, value_area: 800 } },
@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Typed.js
   if (document.querySelector('#typed-text') && typeof Typed !== 'undefined') {
     new Typed('#typed-text', {
-      strings: ['Frontend Developer', 'Web Designer', 'Wordpress Developer', 'Digital Solutions Creator'],
+      strings: window.PORTFOLIO_CONTENT?.typed?.["services.html"] || ['Frontend Developer', 'Web Designer', 'WordPress Developer', 'Digital Solutions Creator'],
       typeSpeed: 60,
       backSpeed: 30,
       backDelay: 1000,
@@ -61,8 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // ===== تحميل الخدمات من JSON =====
   const container = document.getElementById('services-container');
 
-  fetch('./data/services.json')
-    .then(response => response.json())
+  (window.PORTFOLIO_CONTENT ? Promise.resolve(window.PORTFOLIO_CONTENT) : fetch('./data/services.json').then(response => { if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); }))
     .then(data => {
       const services = data.services || [];
 
@@ -72,12 +71,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
         card.innerHTML = `
           <div class="flex justify-center mb-4">
-            <i class="${service.icon || 'fas fa-code'} text-5xl text-blue-500 pulse-icon"></i>
+            <i class=" text-5xl text-blue-500 pulse-icon"></i>
           </div>
-          <h3 class="text-2xl font-semibold text-white mb-3 text-center">${service.title}</h3>
-          <p class="text-gray-400 text-center">${service.description}</p>
+          <h3 class="text-2xl font-semibold text-white mb-3 text-center"></h3>
+          <p class="text-gray-400 text-center"></p>
         `;
 
+        const icon = card.querySelector('i');
+        const tokens = String(service.icon || 'fas fa-code').split(/\s+/).filter(t => /^fa[srb]?$|^fa-[a-z0-9-]+$/.test(t));
+        icon.classList.add(...tokens);
+        card.querySelector('h3').textContent = service.title || '';
+        card.querySelector('p').textContent = service.description || '';
         container.appendChild(card);
       });
 
@@ -150,9 +154,5 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // تعطيل الزر الأيمن والاختصارات
-document.addEventListener("contextmenu", e => e.preventDefault());
-document.addEventListener("keydown", function (e) {
-  if (e.key === "F12" || (e.ctrlKey && e.shiftKey && (e.key === "I" || e.key === "J")) || (e.ctrlKey && e.key === "U")) {
-    e.preventDefault();
-  }
-});
+
+

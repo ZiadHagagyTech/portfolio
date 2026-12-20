@@ -62,9 +62,9 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   // Typed.js for Hero Section (Updated to English)
-  if (document.querySelector('#typed-text')) {
+  if (document.querySelector('#typed-text') && typeof Typed !== 'undefined') {
     new Typed('#typed-text', {
-      strings: ['Frontend Developer', 'Web Designer','Wordpress Developer', 'Digital Solutions Creator'],
+      strings: window.PORTFOLIO_CONTENT?.typed?.["index.html"] || ['Frontend Developer', 'Web Designer','WordPress Developer', 'Digital Solutions Creator'],
       typeSpeed: 60,
       backSpeed: 30,
       backDelay: 1000,
@@ -73,7 +73,7 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   // Particles.js (Highly optimized for performance)
-  if (document.querySelector('#particles-js')) {
+  if (document.querySelector('#particles-js') && typeof particlesJS !== 'undefined') {
     particlesJS('particles-js', {
       particles: {
         number: { value: 30, density: { enable: true, value_area: 800 } },
@@ -118,38 +118,6 @@ document.addEventListener('DOMContentLoaded', function () {
   backToTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
-
-  // Statistics Counter Animation (Faster)
-  function animateCounter(element, target, duration) {
-    let start = 0;
-    const stepTime = Math.round(duration / target);
-    const timer = setInterval(() => {
-      start++;
-      element.textContent = start;
-      if (start >= target) {
-        clearInterval(timer);
-        element.textContent = target;
-      }
-    }, stepTime);
-  }
-
-  const statItems = document.querySelectorAll('.stat-item h3');
-  let statsAnimated = false;
-
-  function checkStatsInView() {
-    const statsSection = document.querySelector('#features');
-    const rect = statsSection.getBoundingClientRect();
-    if (rect.top <= window.innerHeight && !statsAnimated) {
-      statItems.forEach(item => {
-        const target = parseInt(item.getAttribute('data-count'));
-        animateCounter(item, target, 1000);
-      });
-      statsAnimated = true;
-    }
-  }
-
-  window.addEventListener('scroll', checkStatsInView);
-  checkStatsInView();
 
   // Skills Progress Bars Fix
   const progressBars = document.querySelectorAll('.skill-progress');
@@ -202,15 +170,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 // تعطيل الزر الأيمن
-document.addEventListener("contextmenu", function (e) {
-  e.preventDefault();
-});
+
 
 // تعطيل اختصارات F12 و Ctrl+Shift+I و Ctrl+Shift+J و Ctrl+U
-document.addEventListener("keydown", function (e) {
-  if (e.key === "F12" || 
-      (e.ctrlKey && e.shiftKey && (e.key === "I" || e.key === "J")) || 
-      (e.ctrlKey && e.key === "U")) {
-      e.preventDefault();
-  }
-});

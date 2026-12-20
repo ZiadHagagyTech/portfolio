@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>لوحة الإدارة | Ziad Hagagy</title>
+<link rel="icon" href="../img/ziad.png">
+<link rel="stylesheet" href="inbox.css">
+<script type="module" src="inbox.js"></script>
+</head>
+<body>
+<main class="login-shell" id="loginView">
+  <div class="login-brand">
+    <a class="brand" href="../index.html"><span class="brand-mark">ZH</span><span dir="ltr">Ziad Hagagy</span></a>
+    <a class="return-link" href="../index.html">العودة إلى الموقع <span aria-hidden="true">←</span></a>
+  </div>
+  <div class="login-card">
+    <div class="login-info">
+      <div class="brand-mark large">ZH</div>
+      <h1>لوحة إدارة الموقع</h1>
+      <p>إدارة رسائل التواصل وتقييمات العملاء في مكان واحد.</p>
+      <div class="login-info-line"><span class="accent-dot"></span> الوصول مخصص لمدير الموقع</div>
+    </div>
+    <div class="login-form-area">
+      <h2>تسجيل الدخول</h2>
+      <p class="subtle">أدخل بيانات حساب الإدارة للمتابعة.</p>
+      <form id="login">
+        <label for="email">البريد الإلكتروني</label>
+        <input id="email" type="email" autocomplete="username" dir="ltr" placeholder="name@example.com" required disabled>
+        <label for="password">كلمة المرور</label>
+        <input id="password" type="password" autocomplete="current-password" placeholder="••••••••••••" required disabled>
+        <button id="loginButton" type="submit" class="primary full" disabled>جاري التهيئة…</button>
+      </form>
+      <p id="loginStatus" class="status" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</main>
+<main class="dashboard" id="panel" hidden>
+  <aside class="sidebar">
+    <a class="brand" href="../index.html"><span class="brand-mark">ZH</span><span dir="ltr">Ziad Hagagy</span></a>
+    <nav class="navigation" aria-label="أقسام الإدارة"><a class="nav-button" href="index.html">إدارة محتوى الموقع ←</a>
+      <button type="button" class="nav-button active" data-section="all" aria-pressed="true">نظرة عامة</button>
+      <button type="button" class="nav-button" data-section="messages" aria-pressed="false">رسائل التواصل <span id="navMessages" class="nav-count">0</span></button>
+      <button type="button" class="nav-button" data-section="feedback" aria-pressed="false">التقييمات <span id="navFeedback" class="nav-count">0</span></button>
+    </nav>
+    <div class="sidebar-bottom">
+      <a href="../index.html" class="secondary page-link">زيارة الموقع ←</a>
+      <button id="logout" type="button" class="secondary logout">تسجيل الخروج</button>
+    </div>
+  </aside>
+  <section class="workspace">
+    <header class="topbar">
+      <div><p class="eyebrow">لوحة الإدارة</p><h1 id="sectionTitle">نظرة عامة</h1></div>
+      <div class="top-actions"><span id="adminEmail" dir="ltr" class="account"></span><button id="refresh" type="button" class="secondary">تحديث البيانات ↻</button></div>
+    </header>
+    <div class="metrics" aria-label="ملخص البيانات">
+      <div class="metric"><span>رسائل التواصل</span><strong id="messageCount">—</strong><button type="button" class="metric-link" data-section="messages">عرض الرسائل ←</button></div>
+      <div class="metric"><span>التقييمات</span><strong id="feedbackCount">—</strong><button type="button" class="metric-link" data-section="feedback">عرض التقييمات ←</button></div>
+      <div class="metric"><span>متوسط التقييم</span><strong id="averageRating">—</strong><span class="rating-caption">من 5 نجوم</span></div>
+    </div>
+    <section class="records-panel" aria-label="قائمة السجلات">
+      <div class="records-heading"><div><h2 id="recordsTitle">كل الرسائل والتقييمات</h2><p id="resultsCount" class="subtle">جاري التحميل…</p></div><label class="search-wrap"><span class="sr-only">بحث في السجلات</span><input id="search" type="search" placeholder="ابحث بالاسم أو النص…" autocomplete="off"></label></div>
+      <p id="status" class="status dashboard-status" role="status" aria-live="polite"></p>
+      <div id="records" class="records"></div>
+    </section>
+  </section>
+</main>
+<noscript><p class="noscript">يجب تفعيل JavaScript لتسجيل الدخول إلى لوحة الإدارة.</p></noscript>
+</body>
+</html>

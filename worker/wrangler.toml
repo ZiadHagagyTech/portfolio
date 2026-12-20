@@ -1,0 +1,10 @@
+name = "portfolio-cms"
+main = "index.mjs"
+compatibility_date = "2026-12-20"
+[vars]
+GITHUB_OWNER = "REPLACE_WITH_GITHUB_USERNAME"
+GITHUB_REPO = "REPLACE_WITH_REPOSITORY"
+GITHUB_BRANCH = "main"
+FIREBASE_PROJECT = "ziad-hagagy---portfolio"
+ADMIN_UID = "aUfS9VW46nZLbH5zBzo1L1OMo6P2"
+ALLOWED_ORIGINS = "https://REPLACE_WITH_GITHUB_USERNAME.github.io,http://127.0.0.1:5500,http://localhost:5500"

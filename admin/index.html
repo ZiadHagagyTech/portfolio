@@ -1,12 +1,19 @@
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="robots" content="noindex" />
-    <title>لوحة التحكم - Ziad Hagagy</title>
-  </head>
-  <body>
-    <script src="https://cdn.jsdelivr.net/npm/decap-cms@^3.0.0/dist/decap-cms.js"></script>
-  </body>
-</html>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>إدارة الموقع | Ziad Hagagy</title><link rel="icon" href="../img/ziad.png"><link rel="stylesheet" href="inbox.css"><link rel="stylesheet" href="cms.css"><script src="cms-config.js"></script><script type="module" src="cms-admin.js"></script></head>
+<body>
+<main class="login-shell" id="loginView">
+<div class="login-brand"><a class="brand" href="../index.html"><span class="brand-mark">ZH</span><span dir="ltr">Ziad Hagagy</span></a><a class="return-link" href="../index.html">العودة إلى الموقع ←</a></div>
+<div class="login-card"><div class="login-info"><div class="brand-mark large">ZH</div><h1>لوحة إدارة الموقع</h1><p>المشروعات، المحتوى، الصور ورسائل العملاء.</p><div class="login-info-line"><span class="accent-dot"></span> الوصول مخصص لمدير الموقع</div></div>
+<div class="login-form-area"><h2>تسجيل الدخول</h2><p class="subtle">استخدم حساب إدارة Firebase.</p><form id="login"><label for="email">البريد الإلكتروني</label><input id="email" type="email" autocomplete="username" dir="ltr" required disabled><label for="password">كلمة المرور</label><input id="password" type="password" autocomplete="current-password" required disabled><button id="loginButton" type="submit" class="primary full" disabled>جاري التهيئة…</button></form><p id="loginStatus" class="status" role="status"></p></div></div></main>
+<main id="panel" class="dashboard cms-dashboard" hidden>
+<aside class="sidebar"><a class="brand" href="../index.html"><span class="brand-mark">ZH</span><span dir="ltr">Ziad Hagagy</span></a>
+<nav class="navigation" aria-label="أقسام الإدارة">
+<button class="nav-button active" data-tab="overview" type="button">نظرة عامة</button><button class="nav-button" data-tab="projects" type="button">المشروعات</button><button class="nav-button" data-tab="categories" type="button">التصنيفات</button><button class="nav-button" data-tab="services" type="button">الخدمات</button><button class="nav-button" data-tab="skills" type="button">المهارات</button><button class="nav-button" data-tab="reviews" type="button">آراء العملاء المنشورة</button><button class="nav-button" data-tab="faq" type="button">الأسئلة الشائعة</button><button class="nav-button" data-tab="pages" type="button">محتوى الصفحات</button><button class="nav-button" data-tab="settings" type="button">الإعدادات والروابط</button><button class="nav-button" data-tab="media" type="button">الوسائط</button><button class="nav-button" data-tab="history" type="button">سجل النشر</button><a class="nav-button" href="inbox.html">الرسائل والتقييمات ←</a>
+</nav><div class="sidebar-bottom"><a class="secondary page-link" href="../index.html" target="_blank" rel="noopener">زيارة الموقع ↗</a><button id="logout" class="secondary logout" type="button">تسجيل الخروج</button></div></aside>
+<section class="workspace">
+<header class="topbar"><div><p class="eyebrow" id="connection">إدارة المحتوى</p><h1 id="title">نظرة عامة</h1></div><div class="top-actions"><button class="secondary" id="reload" type="button">إعادة تحميل</button><button class="secondary" id="preview" type="button">معاينة</button><button class="primary" id="publish" type="button" disabled>نشر التعديلات</button></div></header>
+<div class="cms-notice" id="status" role="status" aria-live="polite"></div>
+<section id="editor" class="editor"></section>
+</section></main>
+<dialog id="previewDialog"><div class="preview-bar"><h2>معاينة المسودة</h2><select id="previewPage" aria-label="صفحة المعاينة"></select><button id="closePreview" class="secondary" type="button">إغلاق</button></div><iframe id="previewFrame" title="معاينة الموقع"></iframe></dialog>
+<noscript><p class="noscript">يجب تفعيل JavaScript لاستخدام لوحة الإدارة.</p></noscript>
+</body></html>

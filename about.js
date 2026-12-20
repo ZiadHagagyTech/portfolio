@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Particles.js
-  if (document.getElementById('particles-js')) {
+  if (document.getElementById('particles-js') && typeof particlesJS !== 'undefined') {
     particlesJS('particles-js', {
       particles: {
         number: { value: 100, density: { enable: true, value_area: 800 } },
@@ -116,7 +116,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Typed.js
   if (document.querySelector('#typed-text') && typeof Typed !== 'undefined') {
     new Typed('#typed-text', {
-      strings: ['Frontend Developer', 'UI/UX Designer', 'Digital Innovator'],
+      strings: window.PORTFOLIO_CONTENT?.typed?.["about.html"] || ['Frontend Developer', 'UI/UX Designer', 'Digital Innovator'],
       typeSpeed: 50,
       backSpeed: 30,
       backDelay: 1000,
@@ -146,15 +146,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 // تعطيل الزر الأيمن
-document.addEventListener("contextmenu", function (e) {
-  e.preventDefault();
-});
+
 
 // تعطيل اختصارات F12 و Ctrl+Shift+I و Ctrl+Shift+J و Ctrl+U
-document.addEventListener("keydown", function (e) {
-  if (e.key === "F12" || 
-      (e.ctrlKey && e.shiftKey && (e.key === "I" || e.key === "J")) || 
-      (e.ctrlKey && e.key === "U")) {
-      e.preventDefault();
-  }
-});

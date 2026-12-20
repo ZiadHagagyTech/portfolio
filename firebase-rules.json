@@ -1,0 +1,59 @@
+{
+  "rules": {
+    ".read": "auth != null && auth.uid === 'aUfS9VW46nZLbH5zBzo1L1OMo6P2'",
+    ".write": "auth != null && auth.uid === 'aUfS9VW46nZLbH5zBzo1L1OMo6P2'",
+    "messages": {
+      "$name": {
+        "submissions": {
+          "$id": {
+            ".write": "!data.exists() && newData.exists() && $id.matches(/^[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}:[0-9]{2}( \\([2-5]\\))?$/)",
+            ".validate": "newData.hasChildren([\"name\", \"phone\", \"email\", \"message\", \"sentAt\"]) && newData.child('name').val() === $name",
+            "name": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 120"
+            },
+            "phone": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 11 && newData.val().matches(/^01[0125][0-9]{8}$/)"
+            },
+            "email": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 254"
+            },
+            "message": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 4000"
+            },
+            "$other": {
+              ".validate": false
+            },
+            "sentAt": {
+              ".validate": "newData.isNumber() && newData.val() <= now && newData.val() >= now - 60000"
+            }
+          }
+        }
+      }
+    },
+    "feedback": {
+      "$name": {
+        "submissions": {
+          "$id": {
+            ".write": "!data.exists() && newData.exists() && $id.matches(/^[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}:[0-9]{2}( \\([2-5]\\))?$/)",
+            ".validate": "newData.hasChildren([\"name\", \"rating\", \"comment\", \"sentAt\"]) && newData.child('name').val() === $name",
+            "name": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 120"
+            },
+            "rating": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 1 && newData.val().matches(/^[1-5]$/)"
+            },
+            "comment": {
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 4000"
+            },
+            "$other": {
+              ".validate": false
+            },
+            "sentAt": {
+              ".validate": "newData.isNumber() && newData.val() <= now && newData.val() >= now - 60000"
+            }
+          }
+        }
+      }
+    }
+  }
+}
