@@ -1,2 +1,3 @@
-// Public endpoint only. Never add GitHub tokens, passwords, or private keys here.
-window.PORTFOLIO_CMS_CONFIG = { workerUrl: "" };
+window.PORTFOLIO_CMS_CONFIG = {
+  workerUrl: "https://portfolio-cms.ziad-hagagy-tech.workers.dev"
+};
