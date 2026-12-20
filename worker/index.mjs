@@ -111,7 +111,8 @@ export default {async fetch(request,env){
       const images=body.images||[];if(!array(images,8))throw fail(400,'Maximum 8 image uploads per publish');
       const paths=new Set();for(const im of images){validateImage(im);if(paths.has(im.path))throw fail(400,'Duplicate upload path');paths.add(im.path);}
       const commit=await gh('/git/commits/'+revision);
-      const tree=[
+      /** @type {Array<{path: string, mode: string, type: string, content?: string, sha?: string}>} */
+const tree=[
         {path:'data/cms.json',mode:'100644',type:'blob',content:JSON.stringify(data,null,2)+'\n'},
         {path:'data/cms-data.js',mode:'100644',type:'blob',content:wrapped(data)}
       ];
