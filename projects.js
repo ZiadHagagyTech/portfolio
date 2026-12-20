@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // Particles.js
-  if (document.getElementById('particles-js') && window.innerWidth > 768) {
+  if (document.getElementById('particles-js') && window.innerWidth > 768 && typeof particlesJS !== 'undefined') {
     particlesJS('particles-js', {
       particles: {
         number: { value: 50, density: { enable: true, value_area: 800 } },
@@ -59,7 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Typed.js
   if (document.querySelector('#typed-text') && typeof Typed !== 'undefined') {
     new Typed('#typed-text', {
-      strings: ['Frontend Developer', 'Web Designer', 'Wordpress Developer', 'Digital Solutions Creator'],
+      strings: window.PORTFOLIO_CONTENT?.typed?.["projects.html"] || ['Frontend Developer', 'Web Designer', 'WordPress Developer', 'Digital Solutions Creator'],
       typeSpeed: 50,
       backSpeed: 30,
       backDelay: 1000,
@@ -70,10 +70,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // ===== تحميل المشاريع من JSON =====
   const container = document.getElementById('projects-container');
 
-  fetch('./data/projects.json')
-    .then(response => response.json())
+  (window.PORTFOLIO_CONTENT ? Promise.resolve(window.PORTFOLIO_CONTENT) : fetch('./data/projects.json').then(response => { if (!response.ok) throw new Error('HTTP ' + response.status); return response.json(); }))
     .then(data => {
-      const projects = data.projects || [];
+      const projects = (data.projects || []).filter(project => project.published !== false);
 
       projects.forEach(project => {
         const card = document.createElement('div');
@@ -81,16 +80,30 @@ document.addEventListener('DOMContentLoaded', () => {
         card.setAttribute('data-category', project.category || 'other');
 
         card.innerHTML = `
-          <img src="${project.image}" loading="lazy" alt="${project.title}" class="w-full h-48 object-cover rounded-t-xl">
+          <img src="" loading="lazy" alt="" class="w-full h-48 object-cover rounded-t-xl">
           <div class="p-6">
-            <h3 class="text-xl font-semibold text-white mb-2">${project.title}</h3>
-            <p class="text-gray-400 mb-4">${project.description}</p>
-            <a href="${project.link || '#'}">
+            <h3 class="text-xl font-semibold text-white mb-2"></h3>
+            <p class="text-gray-400 mb-4"></p>
+            <a href="#">
               <p style="color: #3b82f6; text-align: center; border: #3b82f6 dotted;">عرض تفاصيل الموقع</p>
             </a>
           </div>
         `;
 
+        const img = card.querySelector('img');
+        const safeURL = value => { try { const url = new URL(value, document.baseURI); return ['http:', 'https:'].includes(url.protocol) && (url.origin === location.origin || url.protocol === 'https:') ? url.href : null; } catch { return null; } };
+        img.removeAttribute('src');
+        const imageURL = project.image && (window.CMS_SAFE_URL?.(project.image, 'image') || safeURL(project.image));
+        if (imageURL) img.src = imageURL;
+        img.alt = project.title || '';
+        card.querySelector('h3').textContent = project.title || '';
+        card.querySelector('div > p').textContent = project.description || '';
+        const link = card.querySelector('a');
+        const projectLink = project.id ? (project.legacyPage || 'Landing/project.html?id='+encodeURIComponent(project.id)) : project.link;
+        const preview = new URLSearchParams(location.search).get('cmsPreview') === '1';
+        const destination = projectLink && projectLink !== '#' && safeURL(projectLink + (preview ? (projectLink.includes('?') ? '&' : '?')+'cmsPreview=1' : ''));
+        if (destination) link.href = destination;
+        else link.addEventListener('click', e => { e.preventDefault(); alert('تفاصيل هذا المشروع غير متاحة حاليًا.'); });
         container.appendChild(card);
       });
 
@@ -174,9 +187,5 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // تعطيل الزر الأيمن والاختصارات
-document.addEventListener("contextmenu", e => e.preventDefault());
-document.addEventListener("keydown", function (e) {
-  if (e.key === "F12" || (e.ctrlKey && e.shiftKey && (e.key === "I" || e.key === "J")) || (e.ctrlKey && e.key === "U")) {
-    e.preventDefault();
-  }
-});
+
+

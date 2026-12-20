@@ -1,0 +1,4349 @@
+[
+  {
+    "id": "index-1",
+    "page": "index.html",
+    "section": "إعدادات الصفحة",
+    "type": "text",
+    "label": "title · Home | Ziad Hagagy"
+  },
+  {
+    "id": "index-2",
+    "page": "index.html",
+    "section": "إعدادات الصفحة",
+    "type": "image",
+    "label": "favicon · ./img/ziad.png"
+  },
+  {
+    "id": "index-3",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "index-4",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "span · Ziad Hagagy"
+  },
+  {
+    "id": "index-5",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "index-6",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "index-7",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "index-8",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "index-9",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-10",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "index-11",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "index-12",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "index-13",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "index-14",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "index-15",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "index-16",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "index-17",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "index-18",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "index-19",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "index-20",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "index-21",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-22",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "index-23",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "index-24",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "index-25",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "index-26",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "index-27",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "index-28",
+    "page": "index.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "index-29",
+    "page": "index.html",
+    "section": "home",
+    "type": "text",
+    "label": "p · Welcome  I'm"
+  },
+  {
+    "id": "index-30",
+    "page": "index.html",
+    "section": "home",
+    "type": "text",
+    "label": "h1 · Ziad Hagagy"
+  },
+  {
+    "id": "index-31",
+    "page": "index.html",
+    "section": "home",
+    "type": "text",
+    "label": "p · أصنع مواقع تتحدث بلغة المستخدم. مطور واجهات أمامية بخبرة تفوق ثلاث أعوام في"
+  },
+  {
+    "id": "index-32",
+    "page": "index.html",
+    "section": "home",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "index-33",
+    "page": "index.html",
+    "section": "home",
+    "type": "text",
+    "label": "a · تواصل معي"
+  },
+  {
+    "id": "index-34",
+    "page": "index.html",
+    "section": "home",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "index-35",
+    "page": "index.html",
+    "section": "home",
+    "type": "text",
+    "label": "a · استعرض أعمالي"
+  },
+  {
+    "id": "index-36",
+    "page": "index.html",
+    "section": "home",
+    "type": "image",
+    "label": "src · ./img/ziad.jpg"
+  },
+  {
+    "id": "index-37",
+    "page": "index.html",
+    "section": "home",
+    "type": "text",
+    "label": "alt · صورة شخصية"
+  },
+  {
+    "id": "index-38",
+    "page": "index.html",
+    "section": "home",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "index-39",
+    "page": "index.html",
+    "section": "home",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "index-40",
+    "page": "index.html",
+    "section": "home",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "index-41",
+    "page": "index.html",
+    "section": "intro",
+    "type": "text",
+    "label": "h2 · من أنا؟"
+  },
+  {
+    "id": "index-42",
+    "page": "index.html",
+    "section": "intro",
+    "type": "text",
+    "label": "p · أنا زياد حجاجي، مصمم ومطور واجهات أمامية ، شغوف بابتكار تجارب رقمية فريدة و"
+  },
+  {
+    "id": "index-43",
+    "page": "index.html",
+    "section": "intro",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "index-44",
+    "page": "index.html",
+    "section": "intro",
+    "type": "text",
+    "label": "a · تعرف عليّ أكثر"
+  },
+  {
+    "id": "index-45",
+    "page": "index.html",
+    "section": "skills",
+    "type": "text",
+    "label": "h2 · مهاراتي التقنية"
+  },
+  {
+    "id": "index-46",
+    "page": "index.html",
+    "section": "skills",
+    "type": "text",
+    "label": "p · خبراتي في تطوير الواجهات الأمامية باستخدام أحدث التقنيات لتقديم تجارب رقمية"
+  },
+  {
+    "id": "index-47",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h2 · خدماتي المميزة"
+  },
+  {
+    "id": "index-48",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · حلول رقمية مبتكرة مصممة لتحقيق نجاحك الرقمي بأعلى معايير الجودة."
+  },
+  {
+    "id": "index-49",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h3 · تصميم متجاوب"
+  },
+  {
+    "id": "index-50",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · مواقع ويب تعمل بسلاسة على جميع الأجهزة لضمان تجربة مستخدم مثالية."
+  },
+  {
+    "id": "index-51",
+    "page": "index.html",
+    "section": "features",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-52",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "a · ارفع مستوى موقعك الآن!"
+  },
+  {
+    "id": "index-53",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h3 · واجهات جذابة"
+  },
+  {
+    "id": "index-54",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · تصميم واجهات مستخدم تجمع بين الأناقة والوظائفية لإبهار عملائك."
+  },
+  {
+    "id": "index-55",
+    "page": "index.html",
+    "section": "features",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-56",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "a · صمم تجربة لا تُنسى!"
+  },
+  {
+    "id": "index-57",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h3 · أداء عالٍ"
+  },
+  {
+    "id": "index-58",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · تحسين سرعة المواقع لتقديم تجربة تصفح فائقة السلاسة."
+  },
+  {
+    "id": "index-59",
+    "page": "index.html",
+    "section": "features",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-60",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "a · عزز أداء موقعك!"
+  },
+  {
+    "id": "index-61",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h3 · كود نظيف"
+  },
+  {
+    "id": "index-62",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · برمجة عالية الجودة تضمن سهولة الصيانة والتوسع المستقبلي."
+  },
+  {
+    "id": "index-63",
+    "page": "index.html",
+    "section": "features",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-64",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "a · احصل على كود احترافي!"
+  },
+  {
+    "id": "index-65",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h3 · تحسين SEO"
+  },
+  {
+    "id": "index-66",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · استراتيجيات تحسين محركات البحث لزيادة ظهور موقعك."
+  },
+  {
+    "id": "index-67",
+    "page": "index.html",
+    "section": "features",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-68",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "a · تصدر نتائج البحث!"
+  },
+  {
+    "id": "index-69",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h3 · صيانة ودعم"
+  },
+  {
+    "id": "index-70",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · دعم مستمر لضمان عمل موقعك بكفاءة دائمًا."
+  },
+  {
+    "id": "index-71",
+    "page": "index.html",
+    "section": "features",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-72",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "a · حافظ على موقعك مثاليًا!"
+  },
+  {
+    "id": "index-73",
+    "page": "index.html",
+    "section": "features",
+    "type": "number",
+    "label": "data-count · 35"
+  },
+  {
+    "id": "index-74",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h3 · 0"
+  },
+  {
+    "id": "index-75",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · مشروعًا مكتملاً"
+  },
+  {
+    "id": "index-76",
+    "page": "index.html",
+    "section": "features",
+    "type": "number",
+    "label": "data-count · 3"
+  },
+  {
+    "id": "index-77",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h3 · 0"
+  },
+  {
+    "id": "index-78",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · سنوات الخبرة"
+  },
+  {
+    "id": "index-79",
+    "page": "index.html",
+    "section": "features",
+    "type": "number",
+    "label": "data-count · 100"
+  },
+  {
+    "id": "index-80",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "h3 · 0"
+  },
+  {
+    "id": "index-81",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "p · عميلًا راضيًا"
+  },
+  {
+    "id": "index-82",
+    "page": "index.html",
+    "section": "features",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-83",
+    "page": "index.html",
+    "section": "features",
+    "type": "text",
+    "label": "a · اكتشف المزيد من خدماتنا"
+  },
+  {
+    "id": "index-84",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "h2 · عمليتي الإبداعية"
+  },
+  {
+    "id": "index-85",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "p · كيف أحول فكرتك إلى واقع رقمي مذهل في خطوات واضحة ومنظمة."
+  },
+  {
+    "id": "index-86",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "h3 · 1. التخطيط"
+  },
+  {
+    "id": "index-87",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "p · فهم احتياجاتك وتحديد الأهداف لضمان نجاح المشروع من خلال جلسات استشارية مكثف"
+  },
+  {
+    "id": "index-88",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "h3 · 2. التصميم"
+  },
+  {
+    "id": "index-89",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "p · إنشاء واجهات مستخدم جذابة تركز على تجربة المستخدم باستخدام أحدث أدوات التصم"
+  },
+  {
+    "id": "index-90",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "h3 · 3. البرمجة"
+  },
+  {
+    "id": "index-91",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "p · تطوير الكود بجودة عالية باستخدام أفضل الممارسات لضمان الأداء والاستدامة."
+  },
+  {
+    "id": "index-92",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "h3 · 4. الإطلاق"
+  },
+  {
+    "id": "index-93",
+    "page": "index.html",
+    "section": "process",
+    "type": "text",
+    "label": "p · اختبار شامل وإطلاق المشروع مع تقديم دعم مستمر لضمان النجاح."
+  },
+  {
+    "id": "index-94",
+    "page": "index.html",
+    "section": "projects-preview",
+    "type": "text",
+    "label": "h2 · لمحة عن أعمالي"
+  },
+  {
+    "id": "index-95",
+    "page": "index.html",
+    "section": "projects-preview",
+    "type": "text",
+    "label": "p · إليك بعض المشاريع التي تعكس شغفي بالتطوير الرقمي."
+  },
+  {
+    "id": "index-96",
+    "page": "index.html",
+    "section": "projects-preview",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "index-97",
+    "page": "index.html",
+    "section": "projects-preview",
+    "type": "text",
+    "label": "a · عرض جميع المشاريع"
+  },
+  {
+    "id": "index-98",
+    "page": "index.html",
+    "section": "testimonials",
+    "type": "text",
+    "label": "h2 · ماذا يقول عملائي؟"
+  },
+  {
+    "id": "index-99",
+    "page": "index.html",
+    "section": "testimonials",
+    "type": "text",
+    "label": "p · تجارب حقيقية من عملاء سعداء بالعمل معي لتحقيق أهدافهم الرقمية."
+  },
+  {
+    "id": "index-109",
+    "page": "index.html",
+    "section": "inspiration",
+    "type": "text",
+    "label": "h2 · كلمة تحفيزية"
+  },
+  {
+    "id": "index-110",
+    "page": "index.html",
+    "section": "inspiration",
+    "type": "text",
+    "label": "blockquote · \"البرمجة ليست مجرد كتابة أكواد، بل هي فن تحويل الأفكار إلى واقع رقمي يغير ا"
+  },
+  {
+    "id": "index-111",
+    "page": "index.html",
+    "section": "inspiration",
+    "type": "text",
+    "label": "p · - زياد حجاجى"
+  },
+  {
+    "id": "index-112",
+    "page": "index.html",
+    "section": "cta",
+    "type": "text",
+    "label": "h2 · هل أنت جاهز لتحقيق فكرتك؟"
+  },
+  {
+    "id": "index-113",
+    "page": "index.html",
+    "section": "cta",
+    "type": "text",
+    "label": "p · دعنا نعمل معًا لإنشاء تجربة رقمية لا تُنسى. تواصل معي الآن!"
+  },
+  {
+    "id": "index-114",
+    "page": "index.html",
+    "section": "cta",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "index-115",
+    "page": "index.html",
+    "section": "cta",
+    "type": "text",
+    "label": "a · ابدأ الآن"
+  },
+  {
+    "id": "index-116",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · Ziad Hagagy"
+  },
+  {
+    "id": "index-117",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · أصنع مواقع تتحدث بلغة المستخدم. مطور واجهات أمامية بخبرة تفوق ثلاث أعوام في"
+  },
+  {
+    "id": "index-118",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · روابط سريعة"
+  },
+  {
+    "id": "index-119",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "index-120",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "index-121",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "index-122",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "index-123",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "index-124",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "index-125",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "index-126",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "index-127",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "index-128",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "index-129",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "index-130",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "index-131",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · تواصلوا معي"
+  },
+  {
+    "id": "index-132",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · البريد:"
+  },
+  {
+    "id": "index-133",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · mailto:ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "index-134",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "index-135",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · الهاتف:"
+  },
+  {
+    "id": "index-136",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · tel:+201027888008"
+  },
+  {
+    "id": "index-137",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · +201027888008"
+  },
+  {
+    "id": "index-138",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "index-139",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "index-140",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "index-141",
+    "page": "index.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · © 2025 زياد حجاجي. جميع الحقوق محفوظة."
+  },
+  {
+    "id": "about-142",
+    "page": "about.html",
+    "section": "إعدادات الصفحة",
+    "type": "text",
+    "label": "title · About | Ziad Hagagy"
+  },
+  {
+    "id": "about-143",
+    "page": "about.html",
+    "section": "إعدادات الصفحة",
+    "type": "image",
+    "label": "favicon · ./img/ziad.png"
+  },
+  {
+    "id": "about-144",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "about-145",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "span · Ziad Hagagy"
+  },
+  {
+    "id": "about-146",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "about-147",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "about-148",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "about-149",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "about-150",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "about-151",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "about-152",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "about-153",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "about-154",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "about-155",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "about-156",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "about-157",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "about-158",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "about-159",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "about-160",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "about-161",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "about-162",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "about-163",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "about-164",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "about-165",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "about-166",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "about-167",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "about-168",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "about-169",
+    "page": "about.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "about-170",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "text",
+    "label": "p · تعرف عليّ"
+  },
+  {
+    "id": "about-171",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "text",
+    "label": "h1 · زياد حجاجي"
+  },
+  {
+    "id": "about-172",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "text",
+    "label": "p · مطور واجهات أمامية ، أساعد العلامات التجارية في تحويل أفكارها إلى مواقع إلك"
+  },
+  {
+    "id": "about-173",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "about-174",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "text",
+    "label": "a · تواصل معي"
+  },
+  {
+    "id": "about-175",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "about-176",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "text",
+    "label": "a · استعرض أعمالي"
+  },
+  {
+    "id": "about-177",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "image",
+    "label": "src · ./img/ziad.jpg"
+  },
+  {
+    "id": "about-178",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "text",
+    "label": "alt · صورة زياد حجاجي"
+  },
+  {
+    "id": "about-179",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "about-180",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "about-181",
+    "page": "about.html",
+    "section": "about-hero",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "about-182",
+    "page": "about.html",
+    "section": "who-am-i",
+    "type": "text",
+    "label": "h2 · من أنا؟"
+  },
+  {
+    "id": "about-183",
+    "page": "about.html",
+    "section": "who-am-i",
+    "type": "text",
+    "label": "p · مطور واجهات أمامية ومصمم UI/UX شغوف بتحويل الأفكار إلى تجارب رقمية مبتكرة."
+  },
+  {
+    "id": "about-184",
+    "page": "about.html",
+    "section": "who-am-i",
+    "type": "image",
+    "label": "src · ./img/ziad.jpg"
+  },
+  {
+    "id": "about-185",
+    "page": "about.html",
+    "section": "who-am-i",
+    "type": "text",
+    "label": "alt · زياد حجاجي"
+  },
+  {
+    "id": "about-186",
+    "page": "about.html",
+    "section": "who-am-i",
+    "type": "text",
+    "label": "p · أنا زياد حجاجي، مصمم ومطور واجهات أمامية، شغوف بابتكار تجارب رقمية فريدة وم"
+  },
+  {
+    "id": "about-187",
+    "page": "about.html",
+    "section": "who-am-i",
+    "type": "text",
+    "label": "p · إبداعي"
+  },
+  {
+    "id": "about-188",
+    "page": "about.html",
+    "section": "who-am-i",
+    "type": "text",
+    "label": "p · احترافي"
+  },
+  {
+    "id": "about-189",
+    "page": "about.html",
+    "section": "who-am-i",
+    "type": "text",
+    "label": "p · مبتكر"
+  },
+  {
+    "id": "about-190",
+    "page": "about.html",
+    "section": "education",
+    "type": "text",
+    "label": "h2 · خلفيتي التعليمية"
+  },
+  {
+    "id": "about-191",
+    "page": "about.html",
+    "section": "education",
+    "type": "text",
+    "label": "p · مسيرتي الأكاديمية التي شكلت أساس معرفتي في مجال تطوير الواجهات الأمامية وتص"
+  },
+  {
+    "id": "about-192",
+    "page": "about.html",
+    "section": "education",
+    "type": "text",
+    "label": "h3 · بكالوريوس تكنولوجيا التعليم والمعلومات"
+  },
+  {
+    "id": "about-193",
+    "page": "about.html",
+    "section": "education",
+    "type": "text",
+    "label": "p · جامعة [جنوب الوادي]"
+  },
+  {
+    "id": "about-194",
+    "page": "about.html",
+    "section": "education",
+    "type": "text",
+    "label": "p · درست أسس تكنولوجيا المعلومات، تصميم البرمجيات، وتطوير الويب، مع التركيز على"
+  },
+  {
+    "id": "about-195",
+    "page": "about.html",
+    "section": "education",
+    "type": "text",
+    "label": "h3 · دورات تطوير الويب المتقدمة"
+  },
+  {
+    "id": "about-196",
+    "page": "about.html",
+    "section": "education",
+    "type": "text",
+    "label": "p · National Telecommunication Institute | NTI"
+  },
+  {
+    "id": "about-197",
+    "page": "about.html",
+    "section": "education",
+    "type": "text",
+    "label": "p · أكملت دورات في Html & Css and Bootstrap and JavaScript ."
+  },
+  {
+    "id": "about-198",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "h2 · خبراتي ومهاراتي"
+  },
+  {
+    "id": "about-199",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "p · خبرات عملية ومهارات تقنية تمكنني من تقديم حلول رقمية متميزة."
+  },
+  {
+    "id": "about-200",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "h3 · الخبرات العملية"
+  },
+  {
+    "id": "about-201",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "h4 · مطور واجهات أمامية - عمل حر"
+  },
+  {
+    "id": "about-202",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "p · 2022 - الحاضر"
+  },
+  {
+    "id": "about-203",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "p · تطوير مواقع ويب متجاوبة لعملاء دوليين باستخدام HTML & Css and Bootstrap and"
+  },
+  {
+    "id": "about-204",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "h4 · مصمم ومطور Wordpress"
+  },
+  {
+    "id": "about-205",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "p · 2023 - الحاضر"
+  },
+  {
+    "id": "about-206",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "p · تطوير مواقع احترافية باستخدام WordPress مع تخصيص كامل للتصميم والوظائف حسب "
+  },
+  {
+    "id": "about-207",
+    "page": "about.html",
+    "section": "experience-skills",
+    "type": "text",
+    "label": "h3 · المهارات التقنية"
+  },
+  {
+    "id": "about-208",
+    "page": "about.html",
+    "section": "vision",
+    "type": "text",
+    "label": "h2 · رؤيتي وأسلوبي في العمل"
+  },
+  {
+    "id": "about-209",
+    "page": "about.html",
+    "section": "vision",
+    "type": "text",
+    "label": "p · أؤمن بأن التصميم والتطوير يجب أن يجمع بين الإبداع والوظائفية لتقديم تجارب ر"
+  },
+  {
+    "id": "about-210",
+    "page": "about.html",
+    "section": "vision",
+    "type": "text",
+    "label": "h3 · الإبداع"
+  },
+  {
+    "id": "about-211",
+    "page": "about.html",
+    "section": "vision",
+    "type": "text",
+    "label": "p · تصميم حلول مبتكرة تتجاوز توقعات العملاء من خلال واجهات جذابة."
+  },
+  {
+    "id": "about-212",
+    "page": "about.html",
+    "section": "vision",
+    "type": "text",
+    "label": "h3 · الكفاءة"
+  },
+  {
+    "id": "about-213",
+    "page": "about.html",
+    "section": "vision",
+    "type": "text",
+    "label": "p · كود نظيف وأداء عالٍ لضمان تجربة مستخدم سلسة ومستدامة."
+  },
+  {
+    "id": "about-214",
+    "page": "about.html",
+    "section": "vision",
+    "type": "text",
+    "label": "h3 · التركيز على العميل"
+  },
+  {
+    "id": "about-215",
+    "page": "about.html",
+    "section": "vision",
+    "type": "text",
+    "label": "p · فهم احتياجات العميل لتقديم حلول مخصصة تحقق أهدافه."
+  },
+  {
+    "id": "about-216",
+    "page": "about.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "h2 · الإنجازات والشهادات"
+  },
+  {
+    "id": "about-217",
+    "page": "about.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "p · بعض من إنجازاتي وشهاداتي التي تعكس التزامي بالتطوير المستمر والتميز."
+  },
+  {
+    "id": "about-218",
+    "page": "about.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "h3 · جائزة أفضل تصميم ويب"
+  },
+  {
+    "id": "about-219",
+    "page": "about.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "p · حصلت على جائزة أفضل تصميم ويب في NTI ."
+  },
+  {
+    "id": "about-220",
+    "page": "about.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "h3 · شهادة Web Design المعتمدة"
+  },
+  {
+    "id": "about-221",
+    "page": "about.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "p · أكملت شهادة Web Design من NTI"
+  },
+  {
+    "id": "about-222",
+    "page": "about.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "h3 · إكمال 35+ مشروعًا"
+  },
+  {
+    "id": "about-223",
+    "page": "about.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "p · نجحت في تسليم أكثر من 35 مشروع ويب لعملاء من مختلف القطاعات."
+  },
+  {
+    "id": "about-224",
+    "page": "about.html",
+    "section": "cta",
+    "type": "text",
+    "label": "h2 · هل أنت جاهز لتحقيق فكرتك؟"
+  },
+  {
+    "id": "about-225",
+    "page": "about.html",
+    "section": "cta",
+    "type": "text",
+    "label": "p · دعنا نعمل معًا لإنشاء تجربة رقمية لا تُنسى. تواصل معي الآن!"
+  },
+  {
+    "id": "about-226",
+    "page": "about.html",
+    "section": "cta",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "about-227",
+    "page": "about.html",
+    "section": "cta",
+    "type": "text",
+    "label": "a · ابدأ الآن"
+  },
+  {
+    "id": "about-228",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · Ziad Hagagy"
+  },
+  {
+    "id": "about-229",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · أصنع مواقع تتحدث بلغة المستخدم. مطور واجهات أمامية بخبرة تفوق ثلاث أعوام في"
+  },
+  {
+    "id": "about-230",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · روابط سريعة"
+  },
+  {
+    "id": "about-231",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "about-232",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "about-233",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "about-234",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "about-235",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "about-236",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "about-237",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "about-238",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "about-239",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "about-240",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "about-241",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "about-242",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "about-243",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · تواصلوا معي"
+  },
+  {
+    "id": "about-244",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · البريد:"
+  },
+  {
+    "id": "about-245",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · mailto:ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "about-246",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "about-247",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · الهاتف:"
+  },
+  {
+    "id": "about-248",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · tel:+201027888008"
+  },
+  {
+    "id": "about-249",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · +201027888008"
+  },
+  {
+    "id": "about-250",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "about-251",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "about-252",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "about-253",
+    "page": "about.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · © 2025 زياد حجاجي. جميع الحقوق محفوظة."
+  },
+  {
+    "id": "projects-254",
+    "page": "projects.html",
+    "section": "إعدادات الصفحة",
+    "type": "text",
+    "label": "title · Projects | Ziad Hagagy"
+  },
+  {
+    "id": "projects-255",
+    "page": "projects.html",
+    "section": "إعدادات الصفحة",
+    "type": "image",
+    "label": "favicon · ./img/ziad.png"
+  },
+  {
+    "id": "projects-256",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "projects-257",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "span · Ziad Hagagy"
+  },
+  {
+    "id": "projects-258",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "projects-259",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "projects-260",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "projects-261",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "projects-262",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "projects-263",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "projects-264",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "projects-265",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "projects-266",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "projects-267",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "projects-268",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "projects-269",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "projects-270",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "projects-271",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "projects-272",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "projects-273",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "projects-274",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "projects-275",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "projects-276",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "projects-277",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "projects-278",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "projects-279",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "projects-280",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "projects-281",
+    "page": "projects.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "projects-282",
+    "page": "projects.html",
+    "section": "projects-hero",
+    "type": "text",
+    "label": "p · إبداعاتي الرقمية"
+  },
+  {
+    "id": "projects-283",
+    "page": "projects.html",
+    "section": "projects-hero",
+    "type": "text",
+    "label": "h1 · معرض أعمال زياد حجاجي"
+  },
+  {
+    "id": "projects-284",
+    "page": "projects.html",
+    "section": "projects-hero",
+    "type": "text",
+    "label": "p · اكتشف مجموعة من المشاريع التي تجمع بين الإبداع والتقنية لتحقيق تجارب رقمية "
+  },
+  {
+    "id": "projects-285",
+    "page": "projects.html",
+    "section": "projects-hero",
+    "type": "url",
+    "label": "href · #projects"
+  },
+  {
+    "id": "projects-286",
+    "page": "projects.html",
+    "section": "projects-hero",
+    "type": "text",
+    "label": "a · استعرض أعمالي"
+  },
+  {
+    "id": "projects-287",
+    "page": "projects.html",
+    "section": "projects-hero",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "projects-288",
+    "page": "projects.html",
+    "section": "projects-hero",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "projects-289",
+    "page": "projects.html",
+    "section": "projects-hero",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "projects-290",
+    "page": "projects.html",
+    "section": "projects",
+    "type": "text",
+    "label": "h2 · مشاريعي"
+  },
+  {
+    "id": "projects-291",
+    "page": "projects.html",
+    "section": "projects",
+    "type": "text",
+    "label": "p · تصفح أعمالي المتنوعة، مع إمكانية تصفيتها حسب الفئة لاستكشاف إبداعاتي."
+  },
+  {
+    "id": "projects-292",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "text",
+    "label": "h2 · إحصائيات المشاريع"
+  },
+  {
+    "id": "projects-293",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "text",
+    "label": "p · أرقام تعكس حجم العمل والإبداع في مشاريعي."
+  },
+  {
+    "id": "projects-294",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "number",
+    "label": "data-target · 1000"
+  },
+  {
+    "id": "projects-295",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "text",
+    "label": "h3 · 0"
+  },
+  {
+    "id": "projects-296",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "text",
+    "label": "p · ساعة عمل"
+  },
+  {
+    "id": "projects-297",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "number",
+    "label": "data-target · 30"
+  },
+  {
+    "id": "projects-298",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "text",
+    "label": "h3 · 0"
+  },
+  {
+    "id": "projects-299",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "text",
+    "label": "p · تقنيات مستخدمة"
+  },
+  {
+    "id": "projects-300",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "number",
+    "label": "data-target · 99"
+  },
+  {
+    "id": "projects-301",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "text",
+    "label": "h3 · 0"
+  },
+  {
+    "id": "projects-302",
+    "page": "projects.html",
+    "section": "project-stats",
+    "type": "text",
+    "label": "p · نسبة رضا العملاء"
+  },
+  {
+    "id": "projects-303",
+    "page": "projects.html",
+    "section": "awards",
+    "type": "text",
+    "label": "h2 · جوائز وشهادات"
+  },
+  {
+    "id": "projects-304",
+    "page": "projects.html",
+    "section": "awards",
+    "type": "text",
+    "label": "p · إنجازاتي المعتمدة التي تعكس التزامي بالتميز."
+  },
+  {
+    "id": "projects-305",
+    "page": "projects.html",
+    "section": "awards",
+    "type": "text",
+    "label": "h3 · جائزة أفضل تصميم ويب"
+  },
+  {
+    "id": "projects-306",
+    "page": "projects.html",
+    "section": "awards",
+    "type": "text",
+    "label": "p · حصلت على جائزة أفضل تصميم ويب في NTI ."
+  },
+  {
+    "id": "projects-307",
+    "page": "projects.html",
+    "section": "awards",
+    "type": "text",
+    "label": "h3 · شهادة Web Design المعتمدة"
+  },
+  {
+    "id": "projects-308",
+    "page": "projects.html",
+    "section": "awards",
+    "type": "text",
+    "label": "p · أكملت شهادة Web Design من NTI"
+  },
+  {
+    "id": "projects-309",
+    "page": "projects.html",
+    "section": "awards",
+    "type": "text",
+    "label": "h3 · إكمال 20+ مشروعًا"
+  },
+  {
+    "id": "projects-310",
+    "page": "projects.html",
+    "section": "awards",
+    "type": "text",
+    "label": "p · نجحت في تسليم أكثر من 20 مشروع ويب لعملاء من مختلف القطاعات."
+  },
+  {
+    "id": "projects-311",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "h2 · إنجازاتي"
+  },
+  {
+    "id": "projects-312",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "p · أرقام تتحدث عن رحلتي في تقديم حلول رقمية مبتكرة."
+  },
+  {
+    "id": "projects-313",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "number",
+    "label": "data-target · 35"
+  },
+  {
+    "id": "projects-314",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "h3 · 0"
+  },
+  {
+    "id": "projects-315",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "p · مشروع منجز"
+  },
+  {
+    "id": "projects-316",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "number",
+    "label": "data-target · 100"
+  },
+  {
+    "id": "projects-317",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "h3 · 0"
+  },
+  {
+    "id": "projects-318",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "p · عميل راضٍ"
+  },
+  {
+    "id": "projects-319",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "number",
+    "label": "data-target · 3"
+  },
+  {
+    "id": "projects-320",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "h3 · 0"
+  },
+  {
+    "id": "projects-321",
+    "page": "projects.html",
+    "section": "achievements",
+    "type": "text",
+    "label": "p · سنوات خبرة"
+  },
+  {
+    "id": "projects-322",
+    "page": "projects.html",
+    "section": "cta",
+    "type": "text",
+    "label": "h2 · هل تريد إنشاء مشروع استثنائي؟"
+  },
+  {
+    "id": "projects-323",
+    "page": "projects.html",
+    "section": "cta",
+    "type": "text",
+    "label": "p · تواصل معي اليوم لنبدأ في تحويل رؤيتك إلى تجربة رقمية لا تُنسى!"
+  },
+  {
+    "id": "projects-324",
+    "page": "projects.html",
+    "section": "cta",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "projects-325",
+    "page": "projects.html",
+    "section": "cta",
+    "type": "text",
+    "label": "a · ابدأ مشروعك الآن"
+  },
+  {
+    "id": "projects-326",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · زياد حجاجي"
+  },
+  {
+    "id": "projects-327",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · أصنع مواقع تتحدث بلغة المستخدم. مطور واجهات أمامية بخبرة تفوق ثلاث أعوام في"
+  },
+  {
+    "id": "projects-328",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · روابط سريعة"
+  },
+  {
+    "id": "projects-329",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "projects-330",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "projects-331",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "projects-332",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "projects-333",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "projects-334",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "projects-335",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "projects-336",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "projects-337",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "projects-338",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "projects-339",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "projects-340",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "projects-341",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · تواصلوا معي"
+  },
+  {
+    "id": "projects-342",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · البريد:"
+  },
+  {
+    "id": "projects-343",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · mailto:ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "projects-344",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "projects-345",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · الهاتف:"
+  },
+  {
+    "id": "projects-346",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · tel:+201027888008"
+  },
+  {
+    "id": "projects-347",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · +201027888008"
+  },
+  {
+    "id": "projects-348",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "projects-349",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "projects-350",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "projects-351",
+    "page": "projects.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · © 2025 زياد حجاجي. جميع الحقوق محفوظة."
+  },
+  {
+    "id": "services-352",
+    "page": "services.html",
+    "section": "إعدادات الصفحة",
+    "type": "text",
+    "label": "title · Services | Ziad Hagagy"
+  },
+  {
+    "id": "services-353",
+    "page": "services.html",
+    "section": "إعدادات الصفحة",
+    "type": "image",
+    "label": "favicon · ./img/ziad.png"
+  },
+  {
+    "id": "services-354",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "services-355",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "span · Ziad Hagagy"
+  },
+  {
+    "id": "services-356",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "services-357",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "services-358",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "services-359",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "services-360",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "services-361",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "services-362",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "services-363",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "services-364",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "services-365",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "services-366",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "services-367",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "services-368",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "services-369",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "services-370",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "services-371",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "services-372",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "services-373",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "services-374",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "services-375",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "services-376",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "services-377",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "services-378",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "services-379",
+    "page": "services.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "services-380",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "text",
+    "label": "p · حلول رقمية مبتكرة"
+  },
+  {
+    "id": "services-381",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "text",
+    "label": "h1 · خدمات زياد حجاجي"
+  },
+  {
+    "id": "services-382",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "text",
+    "label": "p · أقدم خدمات تطوير وتصميم رقمية متميزة تحول رؤيتك إلى واقع رقمي احترافي باستخ"
+  },
+  {
+    "id": "services-383",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "services-384",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "text",
+    "label": "a · اطلب خدمتك الآن"
+  },
+  {
+    "id": "services-385",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "services-386",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "text",
+    "label": "a · اكتشف أعمالي"
+  },
+  {
+    "id": "services-387",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "image",
+    "label": "src · ./img/ziad.jpg"
+  },
+  {
+    "id": "services-388",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "text",
+    "label": "alt · صورة زياد حجاجي"
+  },
+  {
+    "id": "services-389",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "services-390",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "services-391",
+    "page": "services.html",
+    "section": "services-hero",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "services-392",
+    "page": "services.html",
+    "section": "services",
+    "type": "text",
+    "label": "h2 · خدماتي المميزة"
+  },
+  {
+    "id": "services-393",
+    "page": "services.html",
+    "section": "services",
+    "type": "text",
+    "label": "p · حلول رقمية مصممة لتعزيز حضورك الرقمي وتحقيق نجاح أعمالك."
+  },
+  {
+    "id": "services-394",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "h2 · مجالات العمل"
+  },
+  {
+    "id": "services-395",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "p · أخدم مجموعة متنوعة من القطاعات لتقديم حلول رقمية مخصصة تناسب احتياجات كل عم"
+  },
+  {
+    "id": "services-396",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "h3 · التجارة الإلكترونية"
+  },
+  {
+    "id": "services-397",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "p · تصميم وتطوير متاجر إلكترونية متجاوبة تزيد من المبيعات وتحسن تجربة العملاء."
+  },
+  {
+    "id": "services-398",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "h3 · التعليم"
+  },
+  {
+    "id": "services-399",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "p · إنشاء منصات تعليمية تفاعلية تدعم التعلم عن بُعد وتجذب الطلاب."
+  },
+  {
+    "id": "services-400",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "h3 · الشركات الناشئة"
+  },
+  {
+    "id": "services-401",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "p · تقديم حلول رقمية مبتكرة تساعد الشركات الناشئة على النمو والتوسع."
+  },
+  {
+    "id": "services-402",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "h3 · المواقع الشخصية"
+  },
+  {
+    "id": "services-403",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "p · تصميم مواقع شخصية احترافية تعكس هويتك وتُبرز أعمالك بأسلوب جذّاب ومتوافق مع"
+  },
+  {
+    "id": "services-404",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "h3 · مشاريع التخرج"
+  },
+  {
+    "id": "services-405",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "p · تصميم مواقع مخصصة لمشاريع التخرج تعكس الفكرة بدقة وتضيف لمسة تقنية احترافية"
+  },
+  {
+    "id": "services-406",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "h3 · برامج إدارة - محاسبة للمحلات التجارية"
+  },
+  {
+    "id": "services-407",
+    "page": "services.html",
+    "section": "industries",
+    "type": "text",
+    "label": "p · تطوير برامج محاسبة ذكية تُسهّل إدارة المحلات التجارية وتدعم تنظيم المبيعات "
+  },
+  {
+    "id": "services-408",
+    "page": "services.html",
+    "section": "tools",
+    "type": "text",
+    "label": "h2 · أدواتي التقنية"
+  },
+  {
+    "id": "services-409",
+    "page": "services.html",
+    "section": "tools",
+    "type": "text",
+    "label": "p · أستخدم أحدث التقنيات والأدوات لتقديم حلول رقمية عالية الجودة."
+  },
+  {
+    "id": "services-410",
+    "page": "services.html",
+    "section": "tools",
+    "type": "text",
+    "label": "p · Bootstrap"
+  },
+  {
+    "id": "services-411",
+    "page": "services.html",
+    "section": "tools",
+    "type": "text",
+    "label": "p · JavaScript"
+  },
+  {
+    "id": "services-412",
+    "page": "services.html",
+    "section": "tools",
+    "type": "text",
+    "label": "p · Figma"
+  },
+  {
+    "id": "services-413",
+    "page": "services.html",
+    "section": "tools",
+    "type": "text",
+    "label": "p · CSS"
+  },
+  {
+    "id": "services-414",
+    "page": "services.html",
+    "section": "tools",
+    "type": "text",
+    "label": "p · HTML5"
+  },
+  {
+    "id": "services-415",
+    "page": "services.html",
+    "section": "tools",
+    "type": "text",
+    "label": "p · GitHub"
+  },
+  {
+    "id": "services-416",
+    "page": "services.html",
+    "section": "why-choose-me",
+    "type": "text",
+    "label": "h2 · لماذا تختارني؟"
+  },
+  {
+    "id": "services-417",
+    "page": "services.html",
+    "section": "why-choose-me",
+    "type": "text",
+    "label": "p · أقدم خدمات تجمع بين الإبداع، الكفاءة، والتخصيص لتحقيق رؤيتك الرقمية."
+  },
+  {
+    "id": "services-418",
+    "page": "services.html",
+    "section": "why-choose-me",
+    "type": "text",
+    "label": "h3 · تصميمات مبتكرة"
+  },
+  {
+    "id": "services-419",
+    "page": "services.html",
+    "section": "why-choose-me",
+    "type": "text",
+    "label": "p · واجهات فريدة تعكس هوية علامتك التجارية وتجذب انتباه العملاء."
+  },
+  {
+    "id": "services-420",
+    "page": "services.html",
+    "section": "why-choose-me",
+    "type": "text",
+    "label": "h3 · تسليم سريع"
+  },
+  {
+    "id": "services-421",
+    "page": "services.html",
+    "section": "why-choose-me",
+    "type": "text",
+    "label": "p · إكمال المشاريع في الوقت المحدد دون المساس بالجودة."
+  },
+  {
+    "id": "services-422",
+    "page": "services.html",
+    "section": "why-choose-me",
+    "type": "text",
+    "label": "h3 · حلول مخصصة"
+  },
+  {
+    "id": "services-423",
+    "page": "services.html",
+    "section": "why-choose-me",
+    "type": "text",
+    "label": "p · خدمات مصممة خصيصًا لتلبية احتياجاتك الفريدة."
+  },
+  {
+    "id": "services-424",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "h2 · عمليتي الإبداعية"
+  },
+  {
+    "id": "services-425",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "p · نهج منظم لتحويل أفكارك إلى تجارب رقمية متميزة."
+  },
+  {
+    "id": "services-426",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "h3 · التخطيط"
+  },
+  {
+    "id": "services-427",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "p · تحليل الاحتياجات ووضع خطة استراتيجية لتحقيق الأهداف."
+  },
+  {
+    "id": "services-428",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "h3 · التصميم"
+  },
+  {
+    "id": "services-429",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "p · إنشاء واجهات مستخدم جذابة باستخدام Figma وأدوات التصميم."
+  },
+  {
+    "id": "services-430",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "h3 · التطوير"
+  },
+  {
+    "id": "services-431",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "p · برمجة مواقع متجاوبة باستخدام React وTailwind CSS."
+  },
+  {
+    "id": "services-432",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "h3 · الإطلاق"
+  },
+  {
+    "id": "services-433",
+    "page": "services.html",
+    "section": "my-process",
+    "type": "text",
+    "label": "p · اختبار شامل وإطلاق الموقع لضمان الأداء الأمثل."
+  },
+  {
+    "id": "services-434",
+    "page": "services.html",
+    "section": "testimonials",
+    "type": "text",
+    "label": "h2 · آراء العملاء"
+  },
+  {
+    "id": "services-435",
+    "page": "services.html",
+    "section": "testimonials",
+    "type": "text",
+    "label": "p · تعرف على ما يقوله عملائي عن جودة خدماتي وتأثيرها على أعمالهم."
+  },
+  {
+    "id": "services-445",
+    "page": "services.html",
+    "section": "faq",
+    "type": "text",
+    "label": "h2 · الأسئلة الشائعة"
+  },
+  {
+    "id": "services-446",
+    "page": "services.html",
+    "section": "faq",
+    "type": "text",
+    "label": "p · إجابات على الأسئلة الأكثر شيوعًا حول خدماتي وكيفية العمل معي."
+  },
+  {
+    "id": "services-447",
+    "page": "services.html",
+    "section": "cta",
+    "type": "text",
+    "label": "h2 · هل أنت جاهز لتحويل فكرتك إلى واقع؟"
+  },
+  {
+    "id": "services-448",
+    "page": "services.html",
+    "section": "cta",
+    "type": "text",
+    "label": "p · تواصل معي اليوم لنبدأ في إنشاء تجربة رقمية استثنائية تلبي طموحاتك!"
+  },
+  {
+    "id": "services-449",
+    "page": "services.html",
+    "section": "cta",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "services-450",
+    "page": "services.html",
+    "section": "cta",
+    "type": "text",
+    "label": "a · ابدأ مشروعك الآن"
+  },
+  {
+    "id": "services-451",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · زياد حجاجي"
+  },
+  {
+    "id": "services-452",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · أصنع مواقع تتحدث بلغة المستخدم. مطور واجهات أمامية بخبرة تفوق ثلاث أعوام في"
+  },
+  {
+    "id": "services-453",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · روابط سريعة"
+  },
+  {
+    "id": "services-454",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "services-455",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "services-456",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "services-457",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "services-458",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "services-459",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "services-460",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "services-461",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "services-462",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "services-463",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "services-464",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "services-465",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "services-466",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · تواصلوا معي"
+  },
+  {
+    "id": "services-467",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · البريد:"
+  },
+  {
+    "id": "services-468",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · mailto:ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "services-469",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "services-470",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · الهاتف:"
+  },
+  {
+    "id": "services-471",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · tel:+201027888008"
+  },
+  {
+    "id": "services-472",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · +201027888008"
+  },
+  {
+    "id": "services-473",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "services-474",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "services-475",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "services-476",
+    "page": "services.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · © 2025 زياد حجاجي. جميع الحقوق محفوظة."
+  },
+  {
+    "id": "contact-477",
+    "page": "contact.html",
+    "section": "إعدادات الصفحة",
+    "type": "text",
+    "label": "title · Contact | Ziad Hagagy"
+  },
+  {
+    "id": "contact-478",
+    "page": "contact.html",
+    "section": "إعدادات الصفحة",
+    "type": "image",
+    "label": "favicon · ./img/ziad.png"
+  },
+  {
+    "id": "contact-479",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "contact-480",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "span · Ziad Hagagy"
+  },
+  {
+    "id": "contact-481",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "contact-482",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "contact-483",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "contact-484",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "contact-485",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "contact-486",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "contact-487",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "contact-488",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "contact-489",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "contact-490",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "contact-491",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "contact-492",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "contact-493",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "contact-494",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "contact-495",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "contact-496",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "contact-497",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "contact-498",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "contact-499",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "contact-500",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "contact-501",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "contact-502",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "contact-503",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "contact-504",
+    "page": "contact.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "contact-505",
+    "page": "contact.html",
+    "section": "contact-hero",
+    "type": "text",
+    "label": "p · تواصلوا معي"
+  },
+  {
+    "id": "contact-506",
+    "page": "contact.html",
+    "section": "contact-hero",
+    "type": "text",
+    "label": "h1 · لنعمل معًا"
+  },
+  {
+    "id": "contact-507",
+    "page": "contact.html",
+    "section": "contact-hero",
+    "type": "text",
+    "label": "p · هل لديك فكرة تريد تحويلها إلى واقع رقمي؟ تواصل معي الآن وسأساعدك في تحقيق ر"
+  },
+  {
+    "id": "contact-508",
+    "page": "contact.html",
+    "section": "contact-hero",
+    "type": "url",
+    "label": "href · #contact-form"
+  },
+  {
+    "id": "contact-509",
+    "page": "contact.html",
+    "section": "contact-hero",
+    "type": "text",
+    "label": "a · ابدأ الآن"
+  },
+  {
+    "id": "contact-510",
+    "page": "contact.html",
+    "section": "contact-hero",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "contact-511",
+    "page": "contact.html",
+    "section": "contact-hero",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "contact-512",
+    "page": "contact.html",
+    "section": "contact-hero",
+    "type": "url",
+    "label": "href · tel:+201027888008"
+  },
+  {
+    "id": "contact-513",
+    "page": "contact.html",
+    "section": "contact-form",
+    "type": "text",
+    "label": "h2 · أرسل رسالتك"
+  },
+  {
+    "id": "contact-514",
+    "page": "contact.html",
+    "section": "contact-form",
+    "type": "text",
+    "label": "p · املأ النموذج أدناه وسأتواصل معك في أقرب وقت ممكن."
+  },
+  {
+    "id": "contact-515",
+    "page": "contact.html",
+    "section": "contact-form",
+    "type": "text",
+    "label": "label · الاسم"
+  },
+  {
+    "id": "contact-516",
+    "page": "contact.html",
+    "section": "contact-form",
+    "type": "text",
+    "label": "label · رقم الهاتف"
+  },
+  {
+    "id": "contact-517",
+    "page": "contact.html",
+    "section": "contact-form",
+    "type": "text",
+    "label": "label · البريد الإلكتروني"
+  },
+  {
+    "id": "contact-518",
+    "page": "contact.html",
+    "section": "contact-form",
+    "type": "text",
+    "label": "label · الرسالة"
+  },
+  {
+    "id": "contact-519",
+    "page": "contact.html",
+    "section": "contact-form",
+    "type": "text",
+    "label": "button · إرسال الرسالة"
+  },
+  {
+    "id": "contact-520",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "text",
+    "label": "h2 · معلومات التواصل"
+  },
+  {
+    "id": "contact-521",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "text",
+    "label": "p · يمكنك التواصل معي مباشرة عبر البريد الإلكتروني أو الهاتف، أو زيارة ملفاتي ا"
+  },
+  {
+    "id": "contact-522",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "text",
+    "label": "h3 · البريد الإلكتروني"
+  },
+  {
+    "id": "contact-523",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "url",
+    "label": "href · mailto:ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "contact-524",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "text",
+    "label": "a · ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "contact-525",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "text",
+    "label": "h3 · الهاتف"
+  },
+  {
+    "id": "contact-526",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "url",
+    "label": "href · tel:+201027888008"
+  },
+  {
+    "id": "contact-527",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "text",
+    "label": "a · +201027888008"
+  },
+  {
+    "id": "contact-528",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "text",
+    "label": "h3 · وسائل التواصل"
+  },
+  {
+    "id": "contact-529",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "contact-530",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "contact-531",
+    "page": "contact.html",
+    "section": "contact-info",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "contact-532",
+    "page": "contact.html",
+    "section": "map",
+    "type": "text",
+    "label": "h2 · موقعي"
+  },
+  {
+    "id": "contact-533",
+    "page": "contact.html",
+    "section": "map",
+    "type": "text",
+    "label": "p · يمكنك العثور عليّ هنا، أو تواصل معي مباشرة لتحديد موعد."
+  },
+  {
+    "id": "contact-534",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · زياد حجاجي"
+  },
+  {
+    "id": "contact-535",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · أصنع مواقع تتحدث بلغة المستخدم. مطور واجهات أمامية بخبرة تفوق ثلاث أعوام في"
+  },
+  {
+    "id": "contact-536",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · روابط سريعة"
+  },
+  {
+    "id": "contact-537",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "contact-538",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "contact-539",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "contact-540",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "contact-541",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "contact-542",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "contact-543",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "contact-544",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "contact-545",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "contact-546",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "contact-547",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "contact-548",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "contact-549",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · تواصلوا معي"
+  },
+  {
+    "id": "contact-550",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · البريد:"
+  },
+  {
+    "id": "contact-551",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · mailto:ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "contact-552",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "contact-553",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · الهاتف:"
+  },
+  {
+    "id": "contact-554",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · tel:+201027888008"
+  },
+  {
+    "id": "contact-555",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · +201027888008"
+  },
+  {
+    "id": "contact-556",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "contact-557",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "contact-558",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "contact-559",
+    "page": "contact.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · © 2025 زياد حجاجي. جميع الحقوق محفوظة."
+  },
+  {
+    "id": "evaluation-560",
+    "page": "evaluation.html",
+    "section": "إعدادات الصفحة",
+    "type": "text",
+    "label": "title · Evaluation | Ziad Hagagy"
+  },
+  {
+    "id": "evaluation-561",
+    "page": "evaluation.html",
+    "section": "إعدادات الصفحة",
+    "type": "image",
+    "label": "favicon · ./img/ziad.png"
+  },
+  {
+    "id": "evaluation-562",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "evaluation-563",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "span · Ziad Hagagy"
+  },
+  {
+    "id": "evaluation-564",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "evaluation-565",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "evaluation-566",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "evaluation-567",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "evaluation-568",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "evaluation-569",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "evaluation-570",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "evaluation-571",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "evaluation-572",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "evaluation-573",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "evaluation-574",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "evaluation-575",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "evaluation-576",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "evaluation-577",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "evaluation-578",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "evaluation-579",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "evaluation-580",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "evaluation-581",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "evaluation-582",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "evaluation-583",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "evaluation-584",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "evaluation-585",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "evaluation-586",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "evaluation-587",
+    "page": "evaluation.html",
+    "section": "القائمة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "evaluation-588",
+    "page": "evaluation.html",
+    "section": "feedback-hero",
+    "type": "text",
+    "label": "p · شارك رأيك"
+  },
+  {
+    "id": "evaluation-589",
+    "page": "evaluation.html",
+    "section": "feedback-hero",
+    "type": "text",
+    "label": "h1 · قيّم تجربتك معي"
+  },
+  {
+    "id": "evaluation-590",
+    "page": "evaluation.html",
+    "section": "feedback-hero",
+    "type": "text",
+    "label": "p · رأيك يهمني! ساعدني في تحسين خدماتي من خلال مشاركة تجربتك. تقييمك سيُستخدم ك"
+  },
+  {
+    "id": "evaluation-591",
+    "page": "evaluation.html",
+    "section": "feedback-hero",
+    "type": "url",
+    "label": "href · #feedback-form"
+  },
+  {
+    "id": "evaluation-592",
+    "page": "evaluation.html",
+    "section": "feedback-hero",
+    "type": "text",
+    "label": "a · ابدأ التقييم"
+  },
+  {
+    "id": "evaluation-593",
+    "page": "evaluation.html",
+    "section": "feedback-hero",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "evaluation-594",
+    "page": "evaluation.html",
+    "section": "feedback-hero",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "evaluation-595",
+    "page": "evaluation.html",
+    "section": "feedback-hero",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "evaluation-596",
+    "page": "evaluation.html",
+    "section": "feedback-form",
+    "type": "text",
+    "label": "h2 · شارك تقييمك"
+  },
+  {
+    "id": "evaluation-597",
+    "page": "evaluation.html",
+    "section": "feedback-form",
+    "type": "text",
+    "label": "p · املأ النموذج أدناه لمشاركة رأيك حول تجربتك مع خدماتي."
+  },
+  {
+    "id": "evaluation-598",
+    "page": "evaluation.html",
+    "section": "feedback-form",
+    "type": "text",
+    "label": "label · الاسم"
+  },
+  {
+    "id": "evaluation-599",
+    "page": "evaluation.html",
+    "section": "feedback-form",
+    "type": "text",
+    "label": "label · التقييم العام"
+  },
+  {
+    "id": "evaluation-600",
+    "page": "evaluation.html",
+    "section": "feedback-form",
+    "type": "text",
+    "label": "label · تعليقك عن التجربة"
+  },
+  {
+    "id": "evaluation-601",
+    "page": "evaluation.html",
+    "section": "feedback-form",
+    "type": "text",
+    "label": "button · إرسال التقييم"
+  },
+  {
+    "id": "evaluation-602",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · زياد حجاجي"
+  },
+  {
+    "id": "evaluation-603",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · أصنع مواقع تتحدث بلغة المستخدم. مطور واجهات أمامية بخبرة تفوق ثلاث أعوام في"
+  },
+  {
+    "id": "evaluation-604",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · روابط سريعة"
+  },
+  {
+    "id": "evaluation-605",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · index.html"
+  },
+  {
+    "id": "evaluation-606",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الرئيسية"
+  },
+  {
+    "id": "evaluation-607",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · about.html"
+  },
+  {
+    "id": "evaluation-608",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · نبذة عني"
+  },
+  {
+    "id": "evaluation-609",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · services.html"
+  },
+  {
+    "id": "evaluation-610",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · الخدمات"
+  },
+  {
+    "id": "evaluation-611",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · projects.html"
+  },
+  {
+    "id": "evaluation-612",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · أعمالي"
+  },
+  {
+    "id": "evaluation-613",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · contact.html"
+  },
+  {
+    "id": "evaluation-614",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التواصل"
+  },
+  {
+    "id": "evaluation-615",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · evaluation.html"
+  },
+  {
+    "id": "evaluation-616",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · التقييم"
+  },
+  {
+    "id": "evaluation-617",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "h3 · تواصلوا معي"
+  },
+  {
+    "id": "evaluation-618",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · البريد:"
+  },
+  {
+    "id": "evaluation-619",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · mailto:ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "evaluation-620",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · ziad.hagagy.tech@gmail.com"
+  },
+  {
+    "id": "evaluation-621",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · الهاتف:"
+  },
+  {
+    "id": "evaluation-622",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · tel:+201027888008"
+  },
+  {
+    "id": "evaluation-623",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "a · +201027888008"
+  },
+  {
+    "id": "evaluation-624",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.linkedin.com/in/ziad-hagagy/"
+  },
+  {
+    "id": "evaluation-625",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://www.facebook.com/ZiadHassaann"
+  },
+  {
+    "id": "evaluation-626",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "url",
+    "label": "href · https://wa.me/201027888008"
+  },
+  {
+    "id": "evaluation-627",
+    "page": "evaluation.html",
+    "section": "تذييل الصفحة",
+    "type": "text",
+    "label": "p · © 2025 زياد حجاجي. جميع الحقوق محفوظة."
+  },
+  {
+    "id": "index-seo-description",
+    "page": "index.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "وصف الصفحة"
+  },
+  {
+    "id": "index-seo-keywords",
+    "page": "index.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "الكلمات المفتاحية"
+  },
+  {
+    "id": "about-seo-description",
+    "page": "about.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "وصف الصفحة"
+  },
+  {
+    "id": "about-seo-keywords",
+    "page": "about.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "الكلمات المفتاحية"
+  },
+  {
+    "id": "projects-seo-description",
+    "page": "projects.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "وصف الصفحة"
+  },
+  {
+    "id": "projects-seo-keywords",
+    "page": "projects.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "الكلمات المفتاحية"
+  },
+  {
+    "id": "services-seo-description",
+    "page": "services.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "وصف الصفحة"
+  },
+  {
+    "id": "services-seo-keywords",
+    "page": "services.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "الكلمات المفتاحية"
+  },
+  {
+    "id": "contact-seo-description",
+    "page": "contact.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "وصف الصفحة"
+  },
+  {
+    "id": "contact-seo-keywords",
+    "page": "contact.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "الكلمات المفتاحية"
+  },
+  {
+    "id": "evaluation-seo-description",
+    "page": "evaluation.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "وصف الصفحة"
+  },
+  {
+    "id": "evaluation-seo-keywords",
+    "page": "evaluation.html",
+    "section": "إعدادات SEO",
+    "type": "text",
+    "label": "الكلمات المفتاحية"
+  }
+]
