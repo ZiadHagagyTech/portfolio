@@ -1,0 +1,30 @@
+[
+  [
+    "website",
+    200
+  ],
+  [
+    "admin",
+    200
+  ],
+  [
+    "worker no token",
+    403
+  ],
+  [
+    "worker foreign origin",
+    403
+  ],
+  [
+    "Firebase messages private",
+    401
+  ],
+  [
+    "Firebase feedback private",
+    401
+  ],
+  [
+    "Firebase read-status private",
+    401
+  ]
+]

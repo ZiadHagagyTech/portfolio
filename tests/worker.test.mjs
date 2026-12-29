@@ -41,7 +41,7 @@ assert.equal((await call('/content')).status,401);
 assert.equal((await call('/content',await token('visitor'))).status,403);
 assert.equal((await call('/content',await token(uid,{exp:now-1}))).status,403);
 assert.equal((await call('/content',adminToken,undefined,'https://evil.example')).status,403);
-let response=await call('/content',adminToken);assert.equal(response.status,200);assert.equal((await response.json()).content.projects.length,6);
+let response=await call('/content',adminToken);assert.equal(response.status,200);assert.equal((await response.json()).content.projects.length,content.projects.length);
 response=await call('/publish',adminToken,{revision:'x',content:copy});assert.equal(response.status,409);
 response=await call('/publish',adminToken,{revision:head,content:bad});assert.equal(response.status,400);
 response=await call('/publish',adminToken,{revision:head,content:copy,images:[image]});assert.equal(response.status,200);
@@ -50,3 +50,9 @@ const commit=calls.find(x=>x[0]==='/git/trees'&&x[1]==='POST')[2];assert.deepEqu
 assert.equal(calls.find(x=>x[0].startsWith('/git/refs/heads/'))[2].force,false);
 assert.equal((await call('/history',adminToken)).status,200);
 console.log('PASS: content schema, new project, malicious URL, path and image format, safe JS generation, real RSA signature with mock JWK, authorization, expiry, origin, GitHub mock load/publish/history, revision conflict, atomic tree and non-forced update.');
+const ratingContent=structuredClone(content);
+ratingContent.ratings=[{id:'rating-'+'a'.repeat(64),name:'اسم تجريبي',rating:5}];validate(ratingContent,schema);
+for(const value of [0,6,'5']){const invalid=structuredClone(ratingContent);invalid.ratings[0].rating=value;assert.throws(()=>validate(invalid,schema));}
+const leaked=structuredClone(ratingContent);leaked.ratings[0].phone='00000000000';assert.throws(()=>validate(leaked,schema));
+const dup=structuredClone(ratingContent);dup.ratings.push(dup.ratings[0]);assert.throws(()=>validate(dup,schema));
+console.log('PASS: public rating validation, range, privacy and duplicate IDs.');

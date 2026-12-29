@@ -1,0 +1,276 @@
+[
+  {
+    "device": "desktop",
+    "path": "/index.html",
+    "title": "Home | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/about.html",
+    "title": "About | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/projects.html",
+    "title": "Projects | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "cards": 7,
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/services.html",
+    "title": "Services | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/contact.html",
+    "title": "Contact | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/evaluation.html",
+    "title": "Evaluation | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "rating": "1",
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/Landing/landing1.html",
+    "title": "Smart Taqsi",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/Landing/landing2.html",
+    "title": "Tech Plus Store",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/Landing/landing3.html",
+    "title": "Print Master",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/Landing/landing5.html",
+    "title": "نظام إلكتروني لإنشاء الكارنيهات - كلية الآداب",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/Landing/landing6.html",
+    "title": "نظام البحث عن نتائج الفائزين بمسابقة جيل الفرقان",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/Landing/project.html?id=project-1",
+    "title": "Smart Taqsi",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/admin/index.html",
+    "title": "إدارة الموقع | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "desktop",
+    "path": "/admin/inbox.html",
+    "title": "لوحة الإدارة | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/index.html",
+    "title": "Home | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/about.html",
+    "title": "About | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/projects.html",
+    "title": "Projects | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "cards": 7,
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/services.html",
+    "title": "Services | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/contact.html",
+    "title": "Contact | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/evaluation.html",
+    "title": "Evaluation | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "rating": "1",
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/Landing/landing1.html",
+    "title": "Smart Taqsi",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/Landing/landing2.html",
+    "title": "Tech Plus Store",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/Landing/landing3.html",
+    "title": "Print Master",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/Landing/landing5.html",
+    "title": "نظام إلكتروني لإنشاء الكارنيهات - كلية الآداب",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/Landing/landing6.html",
+    "title": "نظام البحث عن نتائج الفائزين بمسابقة جيل الفرقان",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/Landing/project.html?id=project-1",
+    "title": "Smart Taqsi",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/admin/index.html",
+    "title": "إدارة الموقع | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "device": "mobile",
+    "path": "/admin/inbox.html",
+    "title": "لوحة الإدارة | Ziad Hagagy",
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failed": []
+  },
+  {
+    "mockAdmin": {
+      "reordered": true,
+      "pageGroups": 14,
+      "unread": "0",
+      "ratingImported": 1,
+      "errors": []
+    }
+  },
+  {
+    "mockAdmin": {
+      "reordered": true,
+      "pageGroups": 14,
+      "unread": "0",
+      "ratingImported": 1,
+      "errors": []
+    }
+  }
+]
