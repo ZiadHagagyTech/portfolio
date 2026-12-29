@@ -397,8 +397,8 @@
       "pills": [],
       "features": [],
       "gallery": [],
-      "published": false,
-      "featured": false,
+      "published": true,
+      "featured": true,
       "featuredOrder": 1
     }
   ],
