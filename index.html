@@ -1,24 +1,24 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://portfolio-cms.ziad-hagagy-tech.workers.dev https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firebaseappcheck.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.googleapis.com https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; frame-src 'self' https://ziad-hagagy---portfolio.firebaseapp.com https://www.google.com https://www.recaptcha.net; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-cms-title="index-1">Home | Ziad Hagagy</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="assets/tailwind.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
   <!-- GSAP, Typed.js, Particles.js, and Vanilla Tilt -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.0/dist/vanilla-tilt.min.js"></script>
-  <link rel="icon" href="./img/ziad.png" type="image/png" data-cms-href="index-2">
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/typed.min.js"></script>
+  <script defer src="assets/vendor/particles.js"></script>
+  <script defer src="assets/vendor/vanilla-tilt.min.js"></script>
+  <link rel="icon" href="./img/favicon.png" type="image/png" data-cms-href="index-2">
   <link rel="stylesheet" href="home.css">
-<script src="data/cms-data.js"></script><meta name="description" content="" data-cms-content="index-seo-description"><meta name="keywords" content="" data-cms-content="index-seo-keywords"></head>
+<script defer src="data/cms-data.js"></script><meta name="description" content="" data-cms-content="index-seo-description"><meta name="keywords" content="" data-cms-content="index-seo-keywords"><link rel="stylesheet" href="assets/card-image.css"><script defer src="assets/card-image.js"></script><link rel="stylesheet" href="assets/accessibility.css"></head>
 <body class="bg-gray-950 text-white dark-mode" data-theme="dark">
   <!-- Theme Toggle (Visible only on large screens) -->
-  <!-- <button class="theme-toggle fixed top-4 left-4 z-50 p-3 rounded-full bg-gray-800 hover:bg-gray-700 transition-colors hidden lg:block">
+  <!-- <button class="theme-toggle fixed top-4 left-4 z-50 p-3 rounded-full bg-gray-800 hover:bg-gray-700 transition-colors hidden lg:block" aria-label="تبديل السمة">
     <i class="fas fa-moon text-xl text-white"></i>
   </button> -->
 
@@ -39,12 +39,12 @@
         <li><a href="evaluation.html" class="nav-link text-white hover:text-blue-500 transition-all duration-300 relative" data-cms-href="index-15"><!--cms:index-16-->التقييم</a></li>
       </ul>
       <!-- Hamburger Menu -->
-      <button class="hamburger lg:hidden text-white focus:outline-none">
+      <button class="hamburger lg:hidden text-white focus:outline-none" aria-label="فتح القائمة">
         <i class="fas fa-bars text-2xl"></i>
       </button>
       <!-- Mobile Menu -->
       <div class="mobile-menu fixed top-0 right-0 w-full sm:w-3/4 h-full bg-gray-900 p-8 transform translate-x-full transition-transform duration-500 lg:hidden z-50">
-        <button class="close-menu text-white focus:outline-none mb-8">
+        <button class="close-menu text-white focus:outline-none mb-8" aria-label="إغلاق القائمة">
           <i class="fas fa-times text-2xl"></i>
         </button>
         <ul class="flex flex-col space-y-6 bg-gray-700 p-4 rounded-lg"> <!-- اللون الرمادي هنا -->
@@ -88,19 +88,19 @@
       <!-- Profile Image -->
       <div class="lg:w-1/2 flex justify-center animate-slide-in ml phto">
         <div class="relative profile-img-wrapper">
-          <img src="./img/ziad.jpg" alt="صورة شخصية" class="w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full object-cover border-4 border-blue-500 glow-frame ml-5" data-cms-src="index-36" data-cms-alt="index-37">
+          <img src="./img/ziad.webp" alt="صورة شخصية" class="w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full object-cover border-4 border-blue-500 glow-frame ml-5" fetchpriority="high" decoding="async" data-cms-src="index-36" data-cms-alt="index-37">
         </div>
       </div>
     </div>
     <!-- Social Icons -->
     <div class="fixed right-4 top-1/2 transform -translate-y-1/2 flex flex-col space-y-4 z-20">
-      <a href="https://www.linkedin.com/in/ziad-hagagy/" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="index-38">
+      <a href="https://www.linkedin.com/in/ziad-hagagy/" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="index-38" aria-label="LinkedIn">
         <i class="fab fa-linkedin text-2xl"></i>
       </a>
-      <a href="https://www.facebook.com/ZiadHassaann" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="index-39">
+      <a href="https://www.facebook.com/ZiadHassaann" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="index-39" aria-label="Facebook">
         <i class="fa-brands fa-facebook text-2xl"></i>
       </a>
-      <a href="https://wa.me/201027888008" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="index-40">
+      <a href="https://wa.me/201027888008" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="index-40" aria-label="WhatsApp">
         <i class="fa-brands fa-whatsapp text-2xl"></i>
       </a>
     </div>
@@ -349,28 +349,28 @@
       </p>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8" data-cms-collection="featured">
         <div class="project-card bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300 animate-slide-in">
-          <img src="./Landing/img/1/11.png" alt="مشروع 1" class="w-full h-48 object-cover">
+          <img src="./Landing/img/1/11.webp" alt="مشروع 1" class="w-full h-48 object-cover" loading="lazy" decoding="async">
           <div class="p-6">
             <h3 class="text-xl font-semibold text-white mb-2">Taqsi</h3>
             <p class="text-gray-400 mb-4">"طقسي" هو موقع طقس ذكي متطور مصمم لتقديم تجربة فريدة ومتكاملة لمتابعة الأحوال الجوية بدقة وسهولة. يجمع الموقع بين التصميم العصري والوظائف المتقدمة لتلبية احتياجات المستخدمين بمختلف مستوياتهم.</p>
           </div>
         </div>
         <div class="project-card bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300 animate-slide-in">
-          <img src="./img/pr2.png" alt="مشروع 1" class="w-full h-48 object-cover">
+          <img src="./img/pr2.webp" alt="مشروع 1" class="w-full h-48 object-cover" loading="lazy" decoding="async">
           <div class="p-6">
             <h3 class="text-xl font-semibold text-white mb-2">Tech Plus Store</h3>
             <p class="text-gray-400 mb-4">تطوير متجر إلكتروني بتقنيات حديثة ليوفر أداءً ممتازًا، تجربة مستخدم قوية، وتصميم مخصص يعكس هوية البراند</p>
           </div>
         </div>
         <div class="project-card bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300 animate-slide-in">
-          <img src="./img/pr1.png" alt="مشروع 2" class="w-full h-48 object-cover">
+          <img src="./img/pr1.webp" alt="مشروع 2" class="w-full h-48 object-cover" loading="lazy" decoding="async">
           <div class="p-6">
             <h3 class="text-xl font-semibold text-white mb-2">نظام إلكتروني لإنشاء الكارنيهات - كلية الآداب</h3>
             <p class="text-gray-400 mb-4">تطوير نظام ويب لإنشاء الكارنيهات الإلكترونية لطلاب كلية الآداب - جامعة جنوب الوادي، يتضمن لوحة تحكم متكاملة مع ربط بقاعدة بيانات لعرض بيانات الطالب وتوليد الكارنيه تلقائيًا. يتيح النظام تحميل الكارنيه كصورة، مع تصميم متجاوب وتجربة استخدام سهلة.</p>
           </div>
         </div>
         <div class="project-card bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform duration-300 animate-slide-in">
-          <img src="./img/pr5.png" alt="مشروع 3" class="w-full h-48 object-cover">
+          <img src="./img/pr5.webp" alt="مشروع 3" class="w-full h-48 object-cover" loading="lazy" decoding="async">
           <div class="p-6">
             <h3 class="text-xl font-semibold text-white mb-2">موقع حضانة جيل الفرقان</h3>
             <p class="text-gray-400 mb-4">موقع حضانة جيل الفرقان هو منصة إلكترونية تقدم معلومات شاملة عن الحضانة وخدماتها، وتتيح لأولياء الأمور التسجيل لأطفالهم وإنشاء حسابات لمتابعة حالة الطفل، جدوله، وتقارير التقييم. يتميز الموقع بواجهة سهلة الاستخدام وتصميم متجاوب يدعم جميع الأجهزة.</p>
@@ -472,22 +472,22 @@
           <p class="text-gray-400 mb-2"><!--cms:index-132-->البريد: <a href="mailto:ziad.hagagy.tech@gmail.com" class="text-blue-500 hover:underline" data-cms-href="index-133"><!--cms:index-134-->ziad.hagagy.tech@gmail.com</a></p>
           <p class="text-gray-400 mb-4"><!--cms:index-135-->الهاتف: <a href="tel:+201027888008" class="text-blue-500 hover:underline" data-cms-href="index-136"><!--cms:index-137-->+201027888008</a></p>
           <div class="flex justify-center md:justify-start space-x-4 space-x-reverse">
-            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="index-138"><i class="fab fa-linkedin text-2xl"></i></a>
-            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="index-139"><i class="fa-brands fa-facebook text-2xl"></i></a>
-            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="index-140"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="index-138" aria-label="LinkedIn"><i class="fab fa-linkedin text-2xl"></i></a>
+            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="index-139" aria-label="Facebook"><i class="fa-brands fa-facebook text-2xl"></i></a>
+            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="index-140" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
           </div>
         </div>
       </div>
       <div class="mt-8 text-center text-gray-400">
         <p><!--cms:index-141-->© 2025 زياد حجاجي. جميع الحقوق محفوظة.</p>
       </div>
-      <button class="back-to-top fixed bottom-4 left-4 bg-blue-500 text-white p-3 rounded-full hover:bg-blue-600 transition-all duration-300 hidden">
+      <button class="back-to-top fixed bottom-4 left-4 bg-blue-500 text-white p-3 rounded-full hover:bg-blue-600 transition-all duration-300 hidden" aria-label="العودة لأعلى الصفحة">
         <i class="fas fa-arrow-up"></i>
       </button>
     </div>
   </footer>
 
-  <script src="cms-render.js"></script><script src="script.js"></script>
+  <script defer src="cms-render.js"></script><script defer src="script.js"></script>
 <script src="counters.js" defer></script>
 </body>
 </html>

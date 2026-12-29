@@ -1,0 +1,1 @@
+module.exports={content:['./*.html','./*.js','./Landing/*.html','./assets/page-scripts/*.js'],theme:{extend:{}},plugins:[function({addVariant}){addVariant('light','body.light-mode &')} ]};

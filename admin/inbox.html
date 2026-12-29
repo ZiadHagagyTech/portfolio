@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://portfolio-cms.ziad-hagagy-tech.workers.dev https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firebaseappcheck.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.googleapis.com https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; frame-src 'self' https://ziad-hagagy---portfolio.firebaseapp.com https://www.google.com https://www.recaptcha.net; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <title>لوحة الإدارة | Ziad Hagagy</title>
-<link rel="icon" href="../img/ziad.png">
+<link rel="icon" href="../img/favicon.png">
 <link rel="stylesheet" href="inbox.css">
 <script type="module" src="inbox.js"></script>
 </head>
@@ -42,7 +42,7 @@
     <a class="brand" href="../index.html"><span class="brand-mark">ZH</span><span dir="ltr">Ziad Hagagy</span></a>
     <nav class="navigation" aria-label="أقسام الإدارة"><a class="nav-button" href="index.html">إدارة محتوى الموقع ←</a>
       <button type="button" class="nav-button active" data-section="all" aria-pressed="true">نظرة عامة</button>
-      <button type="button" class="nav-button" data-section="messages" aria-pressed="false">رسائل التواصل <span id="navMessages" class="nav-count">0</span></button>
+      <button type="button" class="nav-button" data-section="messages" aria-pressed="false">رسائل غير مقروءة <span id="navMessages" class="nav-count">0</span></button>
       <button type="button" class="nav-button" data-section="feedback" aria-pressed="false">التقييمات <span id="navFeedback" class="nav-count">0</span></button>
     </nav>
     <div class="sidebar-bottom">
@@ -57,11 +57,11 @@
     </header>
     <div class="metrics" aria-label="ملخص البيانات">
       <div class="metric"><span>رسائل التواصل</span><strong id="messageCount">—</strong><button type="button" class="metric-link" data-section="messages">عرض الرسائل ←</button></div>
-      <div class="metric"><span>التقييمات</span><strong id="feedbackCount">—</strong><button type="button" class="metric-link" data-section="feedback">عرض التقييمات ←</button></div>
+      <div class="metric"><span>رسائل غير مقروءة</span><strong id="unreadCount">—</strong></div><div class="metric"><span>التقييمات</span><strong id="feedbackCount">—</strong><button type="button" class="metric-link" data-section="feedback">عرض التقييمات ←</button></div>
       <div class="metric"><span>متوسط التقييم</span><strong id="averageRating">—</strong><span class="rating-caption">من 5 نجوم</span></div>
     </div>
     <section class="records-panel" aria-label="قائمة السجلات">
-      <div class="records-heading"><div><h2 id="recordsTitle">كل الرسائل والتقييمات</h2><p id="resultsCount" class="subtle">جاري التحميل…</p></div><label class="search-wrap"><span class="sr-only">بحث في السجلات</span><input id="search" type="search" placeholder="ابحث بالاسم أو النص…" autocomplete="off"></label></div>
+      <div class="records-heading"><div><h2 id="recordsTitle">كل الرسائل والتقييمات</h2><p id="resultsCount" class="subtle">جاري التحميل…</p></div><label class="unread-filter"><input id="unreadOnly" type="checkbox"> غير المقروءة فقط</label><label class="search-wrap"><span class="sr-only">بحث في السجلات</span><input id="search" type="search" placeholder="ابحث بالاسم أو النص…" autocomplete="off"></label></div>
       <p id="status" class="status dashboard-status" role="status" aria-live="polite"></p>
       <div id="records" class="records"></div>
     </section>

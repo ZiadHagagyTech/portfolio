@@ -1,0 +1,9 @@
+import {APP_CHECK_SITE_KEY} from './firebase-app-check-config.js';
+let check;
+export async function setupAppCheck(app){if(!APP_CHECK_SITE_KEY)return null;if(!check)check=(async()=>{const {initializeAppCheck,ReCaptchaV3Provider}=await import('https://www.gstatic.com/firebasejs/11.6.0/firebase-app-check.js');return initializeAppCheck(app,{provider:new ReCaptchaV3Provider(APP_CHECK_SITE_KEY),isTokenAutoRefreshEnabled:true});})();return check;}
+export async function appCheckHeaders(config){if(!APP_CHECK_SITE_KEY)return {};const {initializeApp,getApps,getApp}=await import('https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js');const app=getApps().length?getApp():initializeApp(config);const instance=await setupAppCheck(app);const {getToken}=await import('https://www.gstatic.com/firebasejs/11.6.0/firebase-app-check.js');return {'X-Firebase-AppCheck':(await getToken(instance)).token};}
+const pageStart=Date.now();const key=form=>'portfolio-last-submit:'+form.id;
+export function guardSubmission(form){if(form.elements.website_confirmation?.value)return false;let last=0;try{last=Number(localStorage.getItem(key(form))||0);}catch{}if(Date.now()-pageStart<1800||Date.now()-last<45000){alert('يرجى الانتظار قليلًا قبل إعادة الإرسال.');return false;}return true;}
+export function noteSubmission(form){try{localStorage.setItem(key(form),String(Date.now()));}catch{}}
+
+export async function secureDatabaseWrite(config,path,payload){if(!APP_CHECK_SITE_KEY)return false;const {initializeApp,getApps,getApp}=await import('https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js');const app=getApps().length?getApp():initializeApp(config);await setupAppCheck(app);const {getDatabase,ref,set}=await import('https://www.gstatic.com/firebasejs/11.6.0/firebase-database.js');await set(ref(getDatabase(app),path),payload);return true;}

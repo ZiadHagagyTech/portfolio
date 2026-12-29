@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://portfolio-cms.ziad-hagagy-tech.workers.dev https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firebaseappcheck.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.googleapis.com https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; frame-src 'self' https://ziad-hagagy---portfolio.firebaseapp.com https://www.google.com https://www.recaptcha.net; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-cms-title="evaluation-560"> Evaluation | Ziad Hagagy</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="icon" href="./img/ziad.png" type="image/png" data-cms-href="evaluation-561">
+  <link rel="stylesheet" href="assets/tailwind.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+  <link rel="icon" href="./img/favicon.png" type="image/png" data-cms-href="evaluation-561">
   <!-- GSAP, Particles.js, and Vanilla Tilt -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.0/dist/vanilla-tilt.min.js"></script>
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/particles.js"></script>
+  <script defer src="assets/vendor/vanilla-tilt.min.js"></script>
   <!-- Firebase SDK -->
   <style>
     body {
@@ -42,7 +42,7 @@
       100% { transform: scale(1); }
     }
   </style>
-<script src="data/cms-data.js"></script><meta name="description" content="" data-cms-content="evaluation-seo-description"><meta name="keywords" content="" data-cms-content="evaluation-seo-keywords"></head>
+<script defer src="data/cms-data.js"></script><meta name="description" content="" data-cms-content="evaluation-seo-description"><meta name="keywords" content="" data-cms-content="evaluation-seo-keywords"><link rel="stylesheet" href="assets/form-security.css"><link rel="stylesheet" href="assets/ratings.css"><link rel="stylesheet" href="assets/accessibility.css"></head>
 <body class="bg-gray-950 text-white dark-mode" data-theme="dark">
   <!-- Navbar -->
   <nav class="navbar fixed top-0 left-0 w-full z-40 py-4 bg-gray-950 bg-opacity-80 backdrop-blur-md transition-all duration-300">
@@ -58,11 +58,11 @@
         <li><a href="contact.html" class="nav-link text-white hover:text-blue-500 transition-all duration-300 relative" data-cms-href="evaluation-572"><!--cms:evaluation-573-->التواصل</a></li>
         <li><a href="evaluation.html" class="nav-link text-blue-500 hover:text-blue-500 transition-all duration-300 relative font-bold" data-cms-href="evaluation-574"><!--cms:evaluation-575-->التقييم</a></li>
       </ul>
-      <button class="hamburger lg:hidden text-white focus:outline-none">
+      <button class="hamburger lg:hidden text-white focus:outline-none" aria-label="فتح القائمة">
         <i class="fas fa-bars text-2xl"></i>
       </button>
       <div class="mobile-menu fixed top-0 right-0 w-full sm:w-3/4 h-full bg-gray-900 p-8 transform translate-x-full transition-transform duration-500 lg:hidden z-50">
-        <button class="close-menu text-white focus:outline-none mb-8">
+        <button class="close-menu text-white focus:outline-none mb-8" aria-label="إغلاق القائمة">
           <i class="fas fa-times text-2xl"></i>
         </button>
         <ul class="flex flex-col space-y-6 bg-gray-700 p-4 rounded-lg"> <!-- اللون الرمادي هنا -->
@@ -92,13 +92,13 @@
     </div>
     <!-- Social Icons -->
     <div class="fixed right-4 top-1/2 transform -translate-y-1/2 flex flex-col space-y-4 z-20">
-      <a href="https://www.linkedin.com/in/ziad-hagagy/" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="evaluation-593">
+      <a href="https://www.linkedin.com/in/ziad-hagagy/" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="evaluation-593" aria-label="LinkedIn">
         <i class="fab fa-linkedin text-2xl"></i>
       </a>
-      <a href="https://www.facebook.com/ZiadHassaann" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="evaluation-594">
+      <a href="https://www.facebook.com/ZiadHassaann" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="evaluation-594" aria-label="Facebook">
         <i class="fa-brands fa-facebook text-2xl"></i>
       </a>
-      <a href="https://wa.me/201027888008" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="evaluation-595">
+      <a href="https://wa.me/201027888008" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="evaluation-595" aria-label="WhatsApp">
         <i class="fa-brands fa-whatsapp text-2xl"></i>
       </a>
     </div>
@@ -112,7 +112,7 @@
         املأ النموذج أدناه لمشاركة رأيك حول تجربتك مع خدماتي.
       </p>
       <div class="bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-blue-500/50 transition-all duration-300 tilt-card max-w-3xl mx-auto animate-slide-in">
-        <form onsubmit="return false;" id="feedbackForm" class="space-y-6">
+        <form id="feedbackForm" class="space-y-6"><div class="spam-trap" aria-hidden="true"><label>اترك هذا الحقل فارغًا<input name="website_confirmation" tabindex="-1" autocomplete="off"></label></div>
           <div class="flex flex-col">
             <label for="name" class="text-gray-300 mb-2"><!--cms:evaluation-598-->الاسم</label>
             <input type="text" id="name" name="name" class="bg-gray-700 text-white p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300" required>
@@ -120,11 +120,11 @@
           <div class="flex flex-col">
             <label class="text-gray-300 mb-2"><!--cms:evaluation-599-->التقييم العام</label>
             <div class="star-rating flex justify-center space-x-2 space-x-reverse">
-              <i class="fas fa-star text-2xl text-gray-400" data-value="1"></i>
-              <i class="fas fa-star text-2xl text-gray-400" data-value="2"></i>
-              <i class="fas fa-star text-2xl text-gray-400" data-value="3"></i>
-              <i class="fas fa-star text-2xl text-gray-400" data-value="4"></i>
-              <i class="fas fa-star text-2xl text-gray-400" data-value="5"></i>
+              <i class="fas fa-star text-2xl text-gray-400" data-value="1" role="button" tabindex="0" aria-label="1 من 5 نجوم"></i>
+              <i class="fas fa-star text-2xl text-gray-400" data-value="2" role="button" tabindex="0" aria-label="2 من 5 نجوم"></i>
+              <i class="fas fa-star text-2xl text-gray-400" data-value="3" role="button" tabindex="0" aria-label="3 من 5 نجوم"></i>
+              <i class="fas fa-star text-2xl text-gray-400" data-value="4" role="button" tabindex="0" aria-label="4 من 5 نجوم"></i>
+              <i class="fas fa-star text-2xl text-gray-400" data-value="5" role="button" tabindex="0" aria-label="5 من 5 نجوم"></i>
             </div>
             <input type="hidden" id="rating" name="rating" required>
           </div>
@@ -139,6 +139,7 @@
       </div>
     </div>
   </section>
+<section id="public-ratings" class="public-ratings" hidden><div class="container mx-auto px-6"><h2 class="text-3xl font-bold text-center mb-8">تقييمات العملاء</h2><div id="public-rating-list" class="public-rating-list"></div></div></section>
 
   <!-- Footer -->
   <footer class="bg-gray-900 py-12">
@@ -164,237 +165,24 @@
           <p class="text-gray-400 mb-2"><!--cms:evaluation-618-->البريد: <a href="mailto:ziad.hagagy.tech@gmail.com" class="text-blue-500 hover:underline" data-cms-href="evaluation-619"><!--cms:evaluation-620-->ziad.hagagy.tech@gmail.com</a></p>
           <p class="text-gray-400 mb-4"><!--cms:evaluation-621-->الهاتف: <a href="tel:+201027888008" class="text-blue-500 hover:underline" data-cms-href="evaluation-622"><!--cms:evaluation-623-->+201027888008</a></p>
           <div class="flex justify-center md:justify-start space-x-4 space-x-reverse">
-            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="evaluation-624"><i class="fab fa-linkedin text-2xl"></i></a>
-            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="evaluation-625"><i class="fa-brands fa-facebook text-2xl"></i></a>
-            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="evaluation-626"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="evaluation-624" aria-label="LinkedIn"><i class="fab fa-linkedin text-2xl"></i></a>
+            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="evaluation-625" aria-label="Facebook"><i class="fa-brands fa-facebook text-2xl"></i></a>
+            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="evaluation-626" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
           </div>
         </div>
       </div>
       <div class="mt-8 text-center text-gray-400">
         <p><!--cms:evaluation-627-->© 2025 زياد حجاجي. جميع الحقوق محفوظة.</p>
       </div>
-      <button class="back-to-top fixed bottom-4 left-4 bg-blue-500 text-white p-3 rounded-full hover:bg-blue-600 transition-all duration-300 hidden">
+      <button class="back-to-top fixed bottom-4 left-4 bg-blue-500 text-white p-3 rounded-full hover:bg-blue-600 transition-all duration-300 hidden" aria-label="العودة لأعلى الصفحة">
         <i class="fas fa-arrow-up"></i>
       </button>
     </div>
   </footer>
 
-  <script src="cms-render.js"></script><script>
-    document.addEventListener('DOMContentLoaded', () => {
-      // Mobile Menu
-const hamburger = document.querySelector('.hamburger');
-const mobileMenu = document.querySelector('.mobile-menu');
-const closeMenu = document.querySelector('.close-menu');
-
-if (hamburger && mobileMenu && closeMenu) {
-  hamburger.addEventListener('click', () => {
-    mobileMenu.classList.add('active');
-    mobileMenu.classList.remove('translate-x-full');
-  });
-
-  closeMenu.addEventListener('click', () => {
-    mobileMenu.classList.remove('active');
-    mobileMenu.classList.add('translate-x-full');
-  });
-}
-
-      // Navbar Scroll Effect
-      const navbar = document.querySelector('.navbar');
-      if (navbar) {
-        window.addEventListener('scroll', () => {
-          if (window.scrollY > 50) {
-            navbar.classList.add('scrolled');
-          } else {
-            navbar.classList.remove('scrolled');
-          }
-        });
-      }
-
-      // Particles.js
-      if (document.getElementById('particles-js') && typeof particlesJS !== 'undefined') {
-        particlesJS('particles-js', {
-          particles: {
-            number: { value: 100, density: { enable: true, value_area: 800 } },
-            color: { value: '#3b82f6' },
-            shape: { type: 'circle' },
-            opacity: { value: 0.5, random: true },
-            size: { value: 3, random: true },
-            line_linked: { enable: true, distance: 150, color: '#3b82f6', opacity: 0.4, width: 1 },
-            move: { enable: true, speed: 2, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false }
-          },
-          interactivity: {
-            detect_on: 'canvas',
-            events: { onhover: { enable: true, mode: 'grab' }, onclick: { enable: true, mode: 'push' }, resize: true },
-            modes: { grab: { distance: 140, line_linked: { opacity: 1 } }, push: { particles_nb: 4 } }
-          },
-          retina_detect: true
-        });
-      }
-
-      // GSAP Animations
-      if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-        gsap.registerPlugin(ScrollTrigger);
-
-        document.querySelectorAll('.animate-slide-in').forEach((element) => {
-          gsap.from(element, {
-            opacity: 0,
-            y: 50,
-            duration: 1,
-            ease: 'power3.out',
-            scrollTrigger: {
-              trigger: element,
-              start: 'top 80%',
-              toggleActions: 'play none none none'
-            }
-          });
-        });
-      }
-
-      // Vanilla Tilt
-      if (typeof VanillaTilt !== 'undefined') {
-        VanillaTilt.init(document.querySelectorAll('.tilt-card'), {
-          max: 10,
-          speed: 400,
-          perspective: 1000
-        });
-      }
-
-      // Back to Top Button
-      const backToTop = document.querySelector('.back-to-top');
-      if (backToTop) {
-        window.addEventListener('scroll', () => {
-          if (window.scrollY > 300) {
-            backToTop.classList.remove('hidden');
-            backToTop.classList.add('show');
-          } else {
-            backToTop.classList.remove('show');
-            backToTop.classList.add('hidden');
-          }
-        });
-
-        backToTop.addEventListener('click', () => {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-      }
-
-      // Star Rating Logic
-      const stars = document.querySelectorAll('.star-rating .fa-star');
-      const ratingInput = document.getElementById('rating');
-      stars.forEach(star => {
-        star.addEventListener('click', () => {
-          const value = star.getAttribute('data-value');
-          ratingInput.value = value;
-          stars.forEach(s => {
-            if (s.getAttribute('data-value') <= value) {
-              s.classList.add('active');
-            } else {
-              s.classList.remove('active');
-            }
-          });
-        });
-      });
-    });
-
-
-//     // تعطيل الزر الأيمن
-
-
-// تعطيل اختصارات F12 و Ctrl+Shift+I و Ctrl+Shift+J و Ctrl+U
-
-  </script>
+  <script src="ratings.js" defer></script><script defer src="cms-render.js"></script><script defer src="assets/page-scripts/evaluation-1.js"></script>
 
   <!-- Firebase Integration Script -->
-  <script type="module">
-    
-    
-
-    // Your web app's Firebase configuration
-    const firebaseConfig = {
-      apiKey: "AIzaSyCXSRLlvybesZPaGl_nO1Sid4k5-vvL4No",
-      authDomain: "ziad-hagagy---portfolio.firebaseapp.com",
-      databaseURL: "https://ziad-hagagy---portfolio-default-rtdb.firebaseio.com",
-      projectId: "ziad-hagagy---portfolio",
-      storageBucket: "ziad-hagagy---portfolio.firebasestorage.app",
-      messagingSenderId: "625251326898",
-      appId: "1:625251326898:web:0315aa72da7612e10562ab"
-    };
-
-    // Initialize Firebase
-    
-    function cairoDateKey(date) {
-      const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {
-        timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit',
-        hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
-      }).formatToParts(date).map(part => [part.type, part.value]));
-      return `${parts.year}-${parts.month}-${parts.day} ${parts.hour}:${parts.minute}:${parts.second}`;
-    }
-
-    async function saveRecord(path, payload) {
-      const name = payload.name.normalize('NFC').replace(/\s+/g, ' ').trim();
-      if (!name || name.length > 120 || /[.$#\[\]/\u0000-\u001F\u007F]/.test(name)) {
-        throw new Error('INVALID_NAME_KEY');
-      }
-      // The key is the submission time in Cairo; a numeric suffix is only used
-      // if another record already occupies the same second.
-      const dateKey = cairoDateKey(new Date());
-      const body = JSON.stringify({...payload, name, sentAt: {'.sv': 'timestamp'}});
-      const signal = AbortSignal.timeout(15000);
-      for (let attempt = 1; attempt <= 5; attempt++) {
-        const key = attempt === 1 ? dateKey : `${dateKey} (${attempt})`;
-        const url = `${firebaseConfig.databaseURL}/${path}/${encodeURIComponent(name)}/submissions/${encodeURIComponent(key)}.json`;
-        const response = await fetch(url, {
-          method: 'PUT', headers: {'Content-Type': 'application/json'}, body, signal
-        });
-        if (response.ok) return response.json();
-        // The create-only rule also rejects occupied keys. Retry only after
-        // a definite permission rejection, never after timeout/network failure.
-        if (![401, 403].includes(response.status) || attempt === 5) {
-          throw new Error(`Firebase HTTP ${response.status}`);
-        }
-      }
-    }
-
-    // Handle form submission
-    const feedbackForm = document.getElementById('feedbackForm');
-    if (feedbackForm) {
-      feedbackForm.addEventListener('submit', async (e) => {
-        e.preventDefault();
-
-        // Get form values
-        let name = document.getElementById('name').value.trim();
-        const rating = document.getElementById('rating').value;
-        const comment = document.getElementById('comment').value.trim();
-
-        // Validate rating
-        if (!name || !/^[1-5]$/.test(rating)) {
-          alert('يرجى اختيار تقييم بالنجوم.');
-          return;
-        }
-
-        if (name.length > 120 || !comment || comment.length > 4000) { alert('يرجى التحقق من طول الاسم والنص.'); return; }
-        const submitButton = e.currentTarget.querySelector('button[type="submit"]');
-        if (submitButton.disabled) return;
-        submitButton.disabled = true;
-        try {
-          await saveRecord("feedback", {
-            name,
-            rating,
-            comment
-          });
-
-          // Show success message
-          alert('تم إرسال التقييم بنجاح! شكرًا على رأيك.');
-          feedbackForm.reset();
-          document.querySelectorAll('.star-rating .fa-star').forEach(star => star.classList.remove('active'));
-        } catch (error) {
-          // Show error message
-          alert(error.message === 'INVALID_NAME_KEY' ? 'يرجى كتابة الاسم دون الرموز الخاصة مثل النقطة أو الشرطة المائلة.' : 'تعذر تأكيد إرسال التقييم. يرجى المحاولة مرة أخرى بعد التحقق من الاتصال.');
-          console.error('Error saving to Firebase:', error);
-        } finally {
-          submitButton.disabled = false;
-        }
-      });
-    }
-  </script>
+  <script type="module" src="assets/page-scripts/evaluation-2.js"></script>
 </body>
 </html>

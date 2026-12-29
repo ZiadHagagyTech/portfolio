@@ -1,19 +1,19 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://portfolio-cms.ziad-hagagy-tech.workers.dev https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firebaseappcheck.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.googleapis.com https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; frame-src 'self' https://ziad-hagagy---portfolio.firebaseapp.com https://www.google.com https://www.recaptcha.net; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title data-cms-title="projects-254">Projects | Ziad Hagagy</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-  <link rel="icon" href="./img/ziad.png" type="image/png" data-cms-href="projects-255">
+  <link rel="stylesheet" href="assets/tailwind.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/typed.min.js"></script>
+  <script defer src="assets/vendor/particles.js"></script>
+  <link rel="icon" href="./img/favicon.png" type="image/png" data-cms-href="projects-255">
   <link rel="stylesheet" href="projects.css">
-<script src="data/cms-data.js"></script><meta name="description" content="" data-cms-content="projects-seo-description"><meta name="keywords" content="" data-cms-content="projects-seo-keywords"></head>
+<script defer src="data/cms-data.js"></script><meta name="description" content="" data-cms-content="projects-seo-description"><meta name="keywords" content="" data-cms-content="projects-seo-keywords"><link rel="stylesheet" href="assets/card-image.css"><script defer src="assets/card-image.js"></script><link rel="stylesheet" href="assets/accessibility.css"></head>
 <body class="bg-gray-950 text-white">
   <!-- Navbar -->
   <nav class="navbar fixed top-0 left-0 w-full z-40 py-4 bg-gray-950 bg-opacity-80 backdrop-blur-md transition-all duration-300">
@@ -29,12 +29,12 @@
         <li><a href="contact.html" class="nav-link text-white hover:text-blue-500 transition-all duration-300 relative" data-cms-href="projects-266"><!--cms:projects-267-->التواصل</a></li>
         <li><a href="evaluation.html" class="nav-link text-white hover:text-blue-500 transition-all duration-300 relative" data-cms-href="projects-268"><!--cms:projects-269-->التقييم</a></li>
       </ul>
-      <button class="hamburger lg:hidden text-white focus:outline-none">
+      <button class="hamburger lg:hidden text-white focus:outline-none" aria-label="فتح القائمة">
         <i class="fas fa-bars text-2xl"></i>
       </button>
       
       <div class="mobile-menu fixed top-0 right-0 w-full sm:w-3/4 h-full bg-gray-900 p-8 transform translate-x-full transition-transform duration-500 lg:hidden z-50">
-        <button class="close-menu text-white focus:outline-none mb-8">
+        <button class="close-menu text-white focus:outline-none mb-8" aria-label="إغلاق القائمة">
           <i class="fas fa-times text-2xl"></i>
         </button>
         <ul class="flex flex-col space-y-6 bg-gray-700 p-4 rounded-lg"> <!-- اللون الرمادي هنا -->
@@ -67,13 +67,13 @@
       </a>
       <!-- Social Icons -->
       <div class="fixed right-4 top-1/2 transform -translate-y-1/2 flex flex-col space-y-4 z-20">
-        <a href="https://www.linkedin.com/in/ziad-hagagy/" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="projects-287">
+        <a href="https://www.linkedin.com/in/ziad-hagagy/" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="projects-287" aria-label="LinkedIn">
           <i class="fab fa-linkedin text-2xl"></i>
         </a>
-        <a href="https://www.facebook.com/ZiadHassaann" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="projects-288">
+        <a href="https://www.facebook.com/ZiadHassaann" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="projects-288" aria-label="Facebook">
           <i class="fa-brands fa-facebook text-2xl"></i>
         </a>
-        <a href="https://wa.me/201027888008" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="projects-289">
+        <a href="https://wa.me/201027888008" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="projects-289" aria-label="WhatsApp">
           <i class="fa-brands fa-whatsapp text-2xl"></i>
         </a>
       </div>
@@ -240,22 +240,22 @@
           <p class="text-gray-400 mb-2"><!--cms:projects-342-->البريد: <a href="mailto:ziad.hagagy.tech@gmail.com" class="text-blue-500 hover:underline" data-cms-href="projects-343"><!--cms:projects-344-->ziad.hagagy.tech@gmail.com</a></p>
           <p class="text-gray-400 mb-4"><!--cms:projects-345-->الهاتف: <a href="tel:+201027888008" class="text-blue-500 hover:underline" data-cms-href="projects-346"><!--cms:projects-347-->+201027888008</a></p>
           <div class="flex justify-center md:justify-start space-x-4 space-x-reverse">
-            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="projects-348"><i class="fab fa-linkedin text-2xl"></i></a>
-            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="projects-349"><i class="fa-brands fa-facebook text-2xl"></i></a>
-            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="projects-350"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="projects-348" aria-label="LinkedIn"><i class="fab fa-linkedin text-2xl"></i></a>
+            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="projects-349" aria-label="Facebook"><i class="fa-brands fa-facebook text-2xl"></i></a>
+            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="projects-350" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
           </div>
         </div>
       </div>
       <div class="mt-8 text-center text-gray-400">
         <p><!--cms:projects-351-->© 2025 زياد حجاجي. جميع الحقوق محفوظة.</p>
       </div>
-      <button class="back-to-top fixed bottom-4 left-4 bg-blue-500 text-white p-3 rounded-full hover:bg-blue-600 transition-all duration-300 hidden">
+      <button class="back-to-top fixed bottom-4 left-4 bg-blue-500 text-white p-3 rounded-full hover:bg-blue-600 transition-all duration-300 hidden" aria-label="العودة لأعلى الصفحة">
         <i class="fas fa-arrow-up"></i>
       </button>
     </div>
   </footer>
 
-  <script src="cms-render.js"></script><script defer src="projects.js"></script>
+  <script defer src="cms-render.js"></script><script defer src="projects.js"></script>
 <script src="counters.js" defer></script>
 </body>
 </html>

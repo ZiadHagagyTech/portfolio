@@ -56,6 +56,7 @@ function validate(data,schema){
   for(const page of ['index.html','about.html','projects.html','services.html','contact.html'])if(data.typed[page]!==undefined&&(!array(data.typed[page],20)||data.typed[page].some(v=>!text(v,150))))bad();
   if(!/^\d{8,15}$/.test(data.settings.whatsapp))bad();
   if(!data.reviews||Object.keys(data.reviews).length!==2||['index.html','services.html'].some(page=>!array(data.reviews[page],100)||data.reviews[page].some(x=>!x||!text(x.name,120)||!text(x.role,180)||!text(x.quote,5000))))bad();
+  if(data.ratings!==undefined&&(!array(data.ratings,100)||data.ratings.some(x=>!x||!/^rating-[a-f0-9]{64}$/.test(x.id)||!text(x.name,120)||!x.name.trim()||!Number.isInteger(x.rating)||x.rating<1||x.rating>5||Object.keys(x).some(k=>!['id','name','rating'].includes(k)))||new Set(data.ratings.map(x=>x.id)).size!==data.ratings.length))bad();
   if(!array(data.media,1500)||data.media.some(v=>!url(v,{image:true})))bad();
   if(!data.sections||typeof data.sections!=='object'||Object.keys(data.sections).some(k=>!['index.html','about.html','projects.html','services.html','contact.html','evaluation.html'].includes(k)))bad();
   for(const sections of Object.values(data.sections))if(!sections||typeof sections!=='object'||Object.keys(sections).length>50||Object.values(sections).some(v=>typeof v!=='boolean'))bad();
@@ -111,8 +112,8 @@ export default {async fetch(request,env){
       const images=body.images||[];if(!array(images,8))throw fail(400,'Maximum 8 image uploads per publish');
       const paths=new Set();for(const im of images){validateImage(im);if(paths.has(im.path))throw fail(400,'Duplicate upload path');paths.add(im.path);}
       const commit=await gh('/git/commits/'+revision);
-      /** @type {Array<{path: string, mode: string, type: string, content?: string, sha?: string}>} */
-const tree=[
+      /** @type {Array<{path:string,mode:string,type:string,content?:string,sha?:string}>} */
+      const tree=[
         {path:'data/cms.json',mode:'100644',type:'blob',content:JSON.stringify(data,null,2)+'\n'},
         {path:'data/cms-data.js',mode:'100644',type:'blob',content:wrapped(data)}
       ];

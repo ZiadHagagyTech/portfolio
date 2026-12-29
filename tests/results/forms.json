@@ -1,0 +1,13 @@
+{
+  "evaluationWriteMock": true,
+  "contactWriteMock": true,
+  "cooldown": true,
+  "previewBlocked": true,
+  "publicRating": "Test Public Rating\n★★★★★",
+  "alerts": [
+    "تم إرسال التقييم بنجاح! شكرًا على رأيك.",
+    "يرجى الانتظار قليلًا قبل إعادة الإرسال.",
+    "تم إرسال الرسالة إلى قاعدة البيانات بنجاح! سيتم توجيهك إلى واتساب الآن للتواصل المباشر.",
+    "هذه معاينة فقط، لم يتم إرسال البيانات."
+  ]
+}
