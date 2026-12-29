@@ -1,3 +1,4 @@
+import {setupAppCheck} from '../assets/firebase-security.js';
 const firebaseConfig = {
       apiKey: "AIzaSyCXSRLlvybesZPaGl_nO1Sid4k5-vvL4No",
       authDomain: "ziad-hagagy---portfolio.firebaseapp.com",
@@ -10,7 +11,7 @@ const firebaseConfig = {
 const ADMIN_UID = 'aUfS9VW46nZLbH5zBzo1L1OMo6P2';
 const $ = id => document.getElementById(id);
 const form = $('login');
-let auth, db, api, currentSession = 0, selected = 'all', records = [], loading = false;
+let auth, db, api, currentSession = 0, selected = 'all', records = [], loading = false, unreadOnly=false, readMap={};
 const labels = {all:'نظرة عامة', messages:'رسائل التواصل', feedback:'التقييمات'};
 const setStatus = (element, message = '', type = '') => {
   element.textContent = message;
@@ -23,7 +24,7 @@ function formEnabled(enabled, text = 'تسجيل الدخول') {
 const isAdmin = () => auth?.currentUser?.uid === ADMIN_UID;
 function resetPrivateView() {
   currentSession++;
-  records = [];
+  records = [];readMap={};unreadOnly=false;$('unreadOnly').checked=false;$('unreadCount').textContent='—';
   loading = false;
   $('records').replaceChildren();
   $('search').value = '';
@@ -78,6 +79,9 @@ function element(tag, className, value) {
   if (value !== undefined) el.textContent = String(value);
   return el;
 }
+function metaPath(e){return 'adminRead/messages/'+e.groupKey+(e.submissionId===null?'/legacy':'/submissions/'+e.submissionId);}
+function isRead(e){const g=readMap[e.groupKey];return e.submissionId===null?g?.legacy===true:g?.submissions?.[e.submissionId]===true;}
+async function ratingId(e){const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify([e.groupKey,e.submissionId])));return 'rating-'+Array.from(new Uint8Array(bytes),n=>n.toString(16).padStart(2,'0')).join('');}
 function renderCard(entry) {
   const {path, groupKey, submissionId, record} = entry;
   const card = element('article','record'), header = element('div','record-header');
@@ -91,7 +95,7 @@ function renderCard(entry) {
   if(path === 'feedback') {
     const rating = Number(record.rating);
     if (Number.isInteger(rating) && rating>=1 && rating<=5) {
-      const stars = element('span','stars','★'.repeat(rating)+'☆'.repeat(5)); stars.setAttribute('aria-label',rating+' من 5'); details.append(stars,element('span','',rating+' / 5'));
+      const stars = element('span','stars','★'.repeat(rating)+'☆'.repeat(5-rating)); stars.setAttribute('aria-label',rating+' من 5'); details.append(stars,element('span','',rating+' / 5'));
     } else details.append(element('span','','تقييم غير صالح'));
     if(record.recommend) details.append(element('span','','التوصية: '+(record.recommend==='yes'?'نعم':record.recommend==='no'?'لا':record.recommend)));
   }
@@ -121,17 +125,19 @@ function renderCard(entry) {
       try{sessionStorage.setItem('portfolio-review-import',JSON.stringify({name:record.name,quote:record.comment}));location.href='index.html';}catch{setStatus($('status'),'تعذر نقل التقييم.','error');}
     });footer.append(publish);
   }
+  if(path==='messages'){const read=isRead(entry);card.classList.toggle('unread-record',!read);header.append(element('span','read-state',read?'مقروءة':'غير مقروءة'));const mark=element('button','secondary small',read?'تحديد كغير مقروءة':'تحديد كمقروءة');mark.type='button';mark.addEventListener('click',async()=>{if(!isAdmin())return;const ticket=currentSession;mark.disabled=true;try{await api.set(api.ref(db,metaPath(entry)),read?null:true);if(ticket===currentSession&&isAdmin())await load();}catch{setStatus($('status'),'تعذر تحديث حالة القراءة.','error');}finally{mark.disabled=false;}});footer.append(mark);}
+  if(path==='feedback'&&typeof record.name==='string'&&/^[1-5]$/.test(String(record.rating))){for(const [remove,label]of [[false,'عرض في صفحة التقييم'],[true,'إخفاء من صفحة التقييم']]){const b=element('button','secondary small',label);b.type='button';b.addEventListener('click',async()=>{if(!isAdmin()||(!remove&&!confirm('هل وافق العميل على عرض اسمه ونجومه فقط للزوار؟')))return;const id=await ratingId(entry);sessionStorage.setItem('portfolio-rating-action',JSON.stringify({id,remove,name:record.name,rating:Number(record.rating)}));location.href='index.html';});footer.append(b);}}
   footer.append(remove);card.append(footer);return card;
 }
 function render() {
   if (!isAdmin()) return;
   const messages=records.filter(x=>x.path==='messages'), feedback=records.filter(x=>x.path==='feedback');
   const ratings=feedback.map(x=>Number(x.record.rating)).filter(x=>Number.isInteger(x)&&x>=1&&x<=5);
-  $('messageCount').textContent=$('navMessages').textContent=messages.length;
+  $('messageCount').textContent=messages.length;const unread=messages.filter(x=>!isRead(x)).length;$('unreadCount').textContent=$('navMessages').textContent=unread;
   $('feedbackCount').textContent=$('navFeedback').textContent=feedback.length;
   $('averageRating').textContent=ratings.length?(ratings.reduce((a,b)=>a+b,0)/ratings.length).toFixed(1):'—';
   const query=$('search').value.trim().toLowerCase();
-  const visible=records.filter(x=>(selected==='all'||x.path===selected)&&(!query||[x.record.name,x.record.email,x.record.phone,x.record.message,x.record.comment].some(v=>String(v||'').toLowerCase().includes(query))));
+  const visible=records.filter(x=>(selected==='all'||x.path===selected)&&(!unreadOnly||x.path==='messages'&&!isRead(x))&&(!query||[x.record.name,x.record.email,x.record.phone,x.record.message,x.record.comment].some(v=>String(v||'').toLowerCase().includes(query))));
   $('resultsCount').textContent=visible.length+' سجل';
   $('records').replaceChildren();
   if (!visible.length) $('records').append(element('p','empty',query?'لا توجد نتائج مطابقة.':'لا توجد سجلات لعرضها.'));
@@ -145,15 +151,15 @@ function selectSection(section) {
   render();
 }
 document.querySelectorAll('[data-section]').forEach(btn=>btn.addEventListener('click',()=>selectSection(btn.dataset.section)));
-$('search').addEventListener('input',render);
+$('search').addEventListener('input',render);$('unreadOnly').addEventListener('change',()=>{unreadOnly=$('unreadOnly').checked;render();});
 async function load() {
   if (!isAdmin() || loading) return;
   const session=currentSession;loading=true;$('refresh').disabled=true;
   setStatus($('status'),'جاري تحميل البيانات…');
   try {
-    const [messages,feedback]=await Promise.all(['messages','feedback'].map(path=>api.get(api.ref(db,path))));
+    const [messages,feedback,reads]=await Promise.all(['messages','feedback','adminRead/messages'].map(path=>api.get(api.ref(db,path))));
     if (session!==currentSession || !isAdmin()) return;
-    records=[...collect('messages',messages),...collect('feedback',feedback)].sort((a,b)=>(Number(b.record.sentAt)||0)-(Number(a.record.sentAt)||0));
+    readMap=reads.val()||{};records=[...collect('messages',messages),...collect('feedback',feedback)].sort((a,b)=>(Number(b.record.sentAt)||0)-(Number(a.record.sentAt)||0));
     render();setStatus($('status'),'تم تحديث البيانات.','success');
   } catch { if(session===currentSession && isAdmin())setStatus($('status'),'تعذر تحميل البيانات. تحقق من الاتصال والصلاحيات.','error'); }
   finally { if(session===currentSession){loading=false;$('refresh').disabled=false;} }
@@ -171,14 +177,14 @@ async function init() {
       import('https://www.gstatic.com/firebasejs/11.6.0/firebase-database.js')
     ]);
     api={...authSdk,...dbSdk};
-    const app=appSdk.initializeApp(firebaseConfig);auth=api.getAuth(app);db=api.getDatabase(app);
+    const app=appSdk.initializeApp(firebaseConfig);await setupAppCheck(app);auth=api.getAuth(app);db=api.getDatabase(app);
     api.onAuthStateChanged(auth,async user=>{
       resetPrivateView();
       if(user?.uid===ADMIN_UID){
         $('loginView').hidden=true;$('panel').hidden=false;
         $('adminEmail').textContent=user.email||'';
         $('refresh').disabled=false;
-        selectSection('all');await load();
+        selectSection(location.hash==='#feedback'?'feedback':location.hash==='#messages'?'messages':'all');await load();
       } else if(user) {
         try {await api.signOut(auth);} catch {}
         formEnabled(true);setStatus($('loginStatus'),'هذا الحساب غير مصرح له بالدخول.','error');

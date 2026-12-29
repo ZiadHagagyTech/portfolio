@@ -4,7 +4,7 @@
     {
       "title": "Taqsi",
       "description": "\"طقسي\" هو موقع طقس ذكي متطور مصمم لتقديم تجربة فريدة ومتكاملة لمتابعة الأحوال الجوية بدقة وسهولة. يجمع الموقع بين التصميم العصري والوظائف المتقدمة لتلبية احتياجات المستخدمين بمختلف مستوياتهم.",
-      "image": "Landing/img/1/11.png",
+      "image": "Landing/img/1/11.webp",
       "category": "other",
       "id": "project-1",
       "published": true,
@@ -13,7 +13,7 @@
       "legacyPage": "Landing/landing1.html",
       "detailTitle": "Smart Taqsi",
       "detailDescription": "طقسي هو موقع ذكي وحديث لمتابعة أحوال الطقس، صُمّم ليمنح المستخدم تجربة سلسة ومتكاملة، مع واجهة أنيقة ومتجاوبة تعمل بكفاءة على جميع الأجهزة. يوفّر الموقع معلومات تفصيلية دقيقة عن حالة الطقس في أي مدينة، مثل درجة الحرارة، نوع السماء، الشعور الحقيقي، نسبة الرطوبة، الضغط الجوي، سرعة الرياح، أوقات الشروق والغروب، وجودة الهواء. كما يعرض توقعات الطقس على مدار الساعة باستخدام رسوم بيانية سهلة الفهم، بالإضافة إلى توقعات الأيام القادمة بشكل مبسّط وواضح. واحدة من أبرز مزايا \"طقسي\" هي دعمه الكامل للغتين العربية والإنجليزية، ما يجعله مناسبًا لمجموعة واسعة من المستخدمين. كما يقدّم الموقع خيار التبديل بين الوضع الليلي والوضع النهاري، ليضمن تجربة مريحة للعين في مختلف أوقات اليوم. ويتميّز أيضًا بتصميم عصري ومريح، وتجربة استخدام تفاعلية تهدف إلى تقديم أدق المعلومات بأسلوب مبسّط وسريع، مما يجعله أداة مثالية لكل من يهتم بمتابعة الطقس بشكل يومي واحترافي.",
-      "heroImage": "Landing/img/1/11.png",
+      "heroImage": "Landing/img/1/11.webp",
       "visit": "https://ziadhagagytech.github.io/Smart-Taqsi-/",
       "pills": [
         {
@@ -66,18 +66,18 @@
         }
       ],
       "gallery": [
-        "Landing/img/1/11.png",
-        "Landing/img/1/1.png",
-        "Landing/img/1/2.png",
-        "Landing/img/1/3.png",
-        "Landing/img/1/4.png",
-        "Landing/img/1/5.png"
+        "Landing/img/1/11.webp",
+        "Landing/img/1/1.webp",
+        "Landing/img/1/2.webp",
+        "Landing/img/1/3.webp",
+        "Landing/img/1/4.webp",
+        "Landing/img/1/5.webp"
       ]
     },
     {
       "title": "Tech Plus Store",
       "description": "تطوير متجر إلكتروني بتقنيات حديثة ليوفر أداءً ممتازًا، تجربة مستخدم قوية، وتصميم مخصص يعكس هوية البراند",
-      "image": "img/pr2.png",
+      "image": "img/pr2.webp",
       "category": "frontend",
       "id": "project-2",
       "published": true,
@@ -86,7 +86,7 @@
       "legacyPage": "Landing/landing2.html",
       "detailTitle": "Tech Plus Store",
       "detailDescription": "يُعد \"Tech Plus\" منصة رقمية متخصصة في تقديم حلول تصميم وتطوير المواقع الإلكترونية والتسويق الرقمي باحترافية عالية. يتميز الموقع بواجهة استخدام أنيقة ومنظمة، مع تصميم عصري يعكس هوية تقنية واضحة ويعزز تجربة المستخدم.",
-      "heroImage": "Landing/img/2/1.png",
+      "heroImage": "Landing/img/2/1.webp",
       "visit": "https://dev-techpluss.pantheonsite.io/",
       "pills": [
         {
@@ -139,17 +139,17 @@
         }
       ],
       "gallery": [
-        "Landing/img/2/1.png",
-        "Landing/img/2/2.png",
-        "Landing/img/2/3.png",
-        "Landing/img/2/4.png",
-        "Landing/img/2/5.png"
+        "Landing/img/2/1.webp",
+        "Landing/img/2/2.webp",
+        "Landing/img/2/3.webp",
+        "Landing/img/2/4.webp",
+        "Landing/img/2/5.webp"
       ]
     },
     {
       "title": "Print Manager",
       "description": "نظام إلكتروني لإدارة شركة طباعة يوفّر إدارة شاملة للطلبات، حسابات العملاء، وتتبع الطباعة والتكاليف بشكل آلي. يشمل لوحة تحكم للفواتير والتقارير لتحسين الكفاءة وتنظيم العمل باحترافية.",
-      "image": "img/pr3.png",
+      "image": "img/pr3.webp",
       "category": "administration",
       "id": "project-3",
       "published": true,
@@ -158,7 +158,7 @@
       "legacyPage": "Landing/landing3.html",
       "detailTitle": "Print Master",
       "detailDescription": "نظام إلكتروني مخصص لإدارة مطبعة تجارية يقدّم حلاً متكاملاً لتنظيم عمليات حجز وطباعة الملخصات والكتب بشكل احترافي وسلس. يتيح هذا النظام للعملاء تقديم طلبات الطباعة إلكترونيًا من خلال واجهة استخدام بسيطة وسهلة، تتضمن إدخال كافة التفاصيل مثل الاسم، الصف الدراسي، تاريخ الحجز والاستلام، عدد الكتب، ومواصفات الطباعة. يعمل النظام على أتمتة جميع مراحل الطلب بدءًا من الاستقبال وحتى التسليم، مع إمكانية تحديد أسعار الطباعة ومتابعة كل عملية بشكل دقيق. كما يتضمن لوحة تحكم إدارية شاملة تتيح لصاحب المطبعة إدارة الفواتير، وتتبع الحركات المالية، ومراجعة سجل الحجوزات، واستخراج تقارير دورية تساعد على تحسين الأداء واتخاذ قرارات مدروسة. ويتميز النظام أيضًا بوجود حسابات خاصة للمعلمين الأكثر طلبًا، حيث يتم تتبع عدد الطلبات المرتبطة بكل معلم ومنحهم نقاطًا تراكميّة يمكن استبدالها بخصومات أو عروض مخصصة، مما يعزز من ولائهم وتحفيزهم على التعامل المستمر مع المطبعة. تم تصميم النظام ليتكامل مع البنية الرقمية الحديثة للمطابع التجارية ويمنحها مرونة في التوسع، مع ضمان حفظ بيانات العملاء والمعلمين والطلبات ضمن قاعدة بيانات مؤمنة تتيح الرجوع إليها في أي وقت.",
-      "heroImage": "Landing/img/3/1.png",
+      "heroImage": "Landing/img/3/1.webp",
       "visit": "",
       "pills": [
         {
@@ -211,21 +211,21 @@
         }
       ],
       "gallery": [
-        "Landing/img/3/1.png",
-        "Landing/img/3/2.png",
-        "Landing/img/3/3.png",
-        "Landing/img/3/5.png",
-        "Landing/img/3/4.png",
-        "Landing/img/3/6.png",
-        "Landing/img/3/7.png",
-        "Landing/img/3/8.png",
-        "Landing/img/3/9.png"
+        "Landing/img/3/1.webp",
+        "Landing/img/3/2.webp",
+        "Landing/img/3/3.webp",
+        "Landing/img/3/5.webp",
+        "Landing/img/3/4.webp",
+        "Landing/img/3/6.webp",
+        "Landing/img/3/7.webp",
+        "Landing/img/3/8.webp",
+        "Landing/img/3/9.webp"
       ]
     },
     {
       "title": "موقع حضانة جيل الفرقان",
       "description": "موقع حضانة جيل الفرقان هو منصة إلكترونية تقدم معلومات شاملة عن الحضانة وخدماتها، وتتيح لأولياء الأمور التسجيل لأطفالهم وإنشاء حسابات لمتابعة حالة الطفل، جدوله، وتقارير التقييم. يتميز الموقع بواجهة سهلة الاستخدام وتصميم متجاوب يدعم جميع الأجهزة.",
-      "image": "img/pr5.png",
+      "image": "img/pr5.webp",
       "category": "performance",
       "id": "project-4",
       "published": true,
@@ -234,18 +234,18 @@
       "legacyPage": "",
       "detailTitle": "موقع حضانة جيل الفرقان",
       "detailDescription": "موقع حضانة جيل الفرقان هو منصة إلكترونية تقدم معلومات شاملة عن الحضانة وخدماتها، وتتيح لأولياء الأمور التسجيل لأطفالهم وإنشاء حسابات لمتابعة حالة الطفل، جدوله، وتقارير التقييم. يتميز الموقع بواجهة سهلة الاستخدام وتصميم متجاوب يدعم جميع الأجهزة.",
-      "heroImage": "img/pr5.png",
+      "heroImage": "img/pr5.webp",
       "visit": "",
       "pills": [],
       "features": [],
       "gallery": [
-        "img/pr5.png"
+        "img/pr5.webp"
       ]
     },
     {
       "title": "نظام إلكتروني لإنشاء الكارنيهات - كلية الآداب",
       "description": "تطوير نظام ويب لإنشاء الكارنيهات الإلكترونية لطلاب كلية الآداب - جامعة جنوب الوادي، يتضمن لوحة تحكم متكاملة مع ربط بقاعدة بيانات لعرض بيانات الطالب وتوليد الكارنيه تلقائيًا. يتيح النظام تحميل الكارنيه كصورة، مع تصميم متجاوب وتجربة استخدام سهلة.",
-      "image": "img/pr1.png",
+      "image": "img/pr1.webp",
       "category": "Graduation projects",
       "id": "project-5",
       "published": true,
@@ -254,7 +254,7 @@
       "legacyPage": "Landing/landing5.html",
       "detailTitle": "نظام إلكتروني لإنشاء الكارنيهات - كلية الآداب",
       "detailDescription": "تم تطوير نظام إلكتروني متكامل لإنشاء كارنيهات طلابية إلكترونية الخاص بمشروع التخرج في قسم المكتبات بكلية الآداب، جامعة جنوب الوادي. يهدف النظام إلى تسهيل إجراءات تسجيل الطلاب وإصدار الكارنيه الإلكتروني بشكل فوري وآلي. يتيح النظام للطالب إمكانية التسجيل بنفسه عبر واجهة مستخدم سهلة وبسيطة، حيث يقوم بإدخال بياناته الشخصية ورفع صورة شخصية مرفقة. فور إتمام التسجيل، يُصدر النظام مباشرةً كارنيهًا إلكترونيًا يحتوي على جميع بيانات الطالب وصورته، مع تضمين علامة مائية مخصصة لضمان الحماية والمصداقية. يمكن للطالب تحميل الكارنيه بصيغة رقمية وحفظه للاستخدام المستقبلي. من جهة أخرى، يتمتع الموظف الإداري بصلاحية الدخول إلى لوحة تحكم محمية بواسطة اسم مستخدم وكلمة مرور، تتيح له متابعة جميع عمليات التسجيل والكارنيهات الصادرة. يستطيع الموظف متابعة عدد الطلاب المسجلين في كل فرقة دراسية، ورصد عدد الكارنيهات المصدرة، مع إمكانية تحميل تقارير شاملة بسهولة، مما يساهم في تنظيم وإدارة بيانات الطلاب بكفاءة عالية. كما يدعم النظام وظيفة بحث متقدم تتيح للطالب البحث عن كارنيهه الإلكتروني باستخدام اسمه، مع ضمان تسجيل الطالب لمرة واحدة فقط، مما يمنع التكرار ويحافظ على دقة قاعدة البيانات. يعتبر هذا النظام حلًا تقنيًا متطورًا يسهم في تحسين الأداء الإداري وتوفير الوقت والجهد في إصدار الكارنيهات، ويعزز من تجربة الطالب والموظف الإداري على حد سواء من خلال بيئة رقمية آمنة وموثوقة.",
-      "heroImage": "Landing/img/5/1.png",
+      "heroImage": "Landing/img/5/1.webp",
       "visit": "",
       "pills": [
         {
@@ -307,17 +307,17 @@
         }
       ],
       "gallery": [
-        "Landing/img/5/1.png",
-        "Landing/img/5/2.png",
-        "Landing/img/5/3.png",
-        "Landing/img/5/4.png",
-        "Landing/img/5/5.png"
+        "Landing/img/5/1.webp",
+        "Landing/img/5/2.webp",
+        "Landing/img/5/3.webp",
+        "Landing/img/5/4.webp",
+        "Landing/img/5/5.webp"
       ]
     },
     {
       "title": "نظام البحث عن نتائج الفائزين بمسابقة جيل الفرقان",
       "description": "نظام إدارة يعتمد على قاعدة بيانات ديناميكية لتتبع نتائج الطلاب، بشكل آلي وسهل من خلال لوحة تحكم متجاوبة.",
-      "image": "img/pr4.png",
+      "image": "img/pr4.webp",
       "category": "administration",
       "id": "project-6",
       "published": true,
@@ -326,7 +326,7 @@
       "legacyPage": "Landing/landing6.html",
       "detailTitle": "نظام البحث عن نتائج الفائزين بمسابقة جيل الفرقان",
       "detailDescription": "منصة بحث إلكترونية تعتمد على قاعدة بيانات ديناميكية، تتيح لأولياء الأمور والعاملين في حضانة جيل الفرقان البحث بسهولة عن نتائج المسابقة القرآنية للأطفال باستخدام الاسم أو رقم الهوية. يتميز الموقع بواجهة بسيطة وسريعة الاستجابة، توفر وصولًا فوريًا ودقيقًا للبيانات بدون الحاجة لتسجيل دخول، مما يسهل متابعة أداء الأطفال في المسابقة القرآنية بشكل فعال وموثوق.",
-      "heroImage": "Landing/img/6/1.png",
+      "heroImage": "Landing/img/6/1.webp",
       "visit": "",
       "pills": [
         {
@@ -379,8 +379,8 @@
         }
       ],
       "gallery": [
-        "Landing/img/6/1.png",
-        "Landing/img/6/2.png"
+        "Landing/img/6/1.webp",
+        "Landing/img/6/2.webp"
       ]
     },
     {
@@ -388,8 +388,8 @@
       "title": "Gym Management System",
       "description": "نظام ذكي لإدارة صالات الألعاب الرياضية، مصمم لتسهيل تنظيم وإدارة الأعضاء والاشتراكات والمدفوعات والحضور، من خلال لوحة تحكم عصرية توفر رؤية واضحة للعمليات اليومية وإحصائيات الأداء، مع نظام صلاحيات متعدد المستخدمين وقاعدة بيانات محلية تتيح العمل دون الحاجة إلى اتصال بالإنترنت.",
       "category": "administration",
-      "image": "img/ziad.png",
-      "heroImage": "img/ziad.png",
+      "image": "img/ziad-logo.webp",
+      "heroImage": "img/ziad-logo.webp",
       "legacyPage": "",
       "detailTitle": "Gym Management System",
       "detailDescription": "نظام ذكي لإدارة صالات الألعاب الرياضية، مصمم لتسهيل تنظيم وإدارة الأعضاء والاشتراكات والمدفوعات والحضور، من خلال لوحة تحكم عصرية توفر رؤية واضحة للعمليات اليومية وإحصائيات الأداء، مع نظام صلاحيات متعدد المستخدمين وقاعدة بيانات محلية تتيح العمل دون الحاجة إلى اتصال بالإنترنت.",
@@ -540,7 +540,7 @@
   ],
   "fields": {
     "index-1": "Home | Ziad Hagagy",
-    "index-2": "./img/ziad.png",
+    "index-2": "./img/favicon.png",
     "index-3": "index.html",
     "index-4": "Ziad Hagagy",
     "index-5": "index.html",
@@ -574,7 +574,7 @@
     "index-33": "\n            تواصل معي\n          ",
     "index-34": "projects.html",
     "index-35": "\n            استعرض أعمالي\n            ",
-    "index-36": "./img/ziad.jpg",
+    "index-36": "./img/ziad.webp",
     "index-37": "صورة شخصية",
     "index-38": "https://www.linkedin.com/in/ziad-hagagy/",
     "index-39": "https://www.facebook.com/ZiadHassaann",
@@ -672,7 +672,7 @@
     "index-140": "https://wa.me/201027888008",
     "index-141": "© 2025 زياد حجاجي. جميع الحقوق محفوظة.",
     "about-142": "About | Ziad Hagagy",
-    "about-143": "./img/ziad.png",
+    "about-143": "./img/favicon.png",
     "about-144": "index.html",
     "about-145": "Ziad Hagagy",
     "about-146": "index.html",
@@ -706,14 +706,14 @@
     "about-174": "\n            تواصل معي\n          ",
     "about-175": "projects.html",
     "about-176": "\n            استعرض أعمالي\n            ",
-    "about-177": "./img/ziad.jpg",
+    "about-177": "./img/ziad.webp",
     "about-178": "صورة زياد حجاجي",
     "about-179": "https://www.linkedin.com/in/ziad-hagagy/",
     "about-180": "https://www.facebook.com/ZiadHassaann",
     "about-181": "https://wa.me/201027888008",
     "about-182": "من أنا؟",
     "about-183": "\n        مطور واجهات أمامية ومصمم UI/UX شغوف بتحويل الأفكار إلى تجارب رقمية مبتكرة.\n      ",
-    "about-184": "./img/ziad.jpg",
+    "about-184": "./img/ziad.webp",
     "about-185": "زياد حجاجي",
     "about-186": "\n            أنا زياد حجاجي، مصمم ومطور واجهات أمامية، شغوف بابتكار تجارب رقمية فريدة ومتميزة. حاصل على درجة البكالوريوس في تكنولوجيا التعليم والمعلومات، وأمتلك خبرة تمتد لأكثر من ثلاث أعوام في مجال تصميم وتطوير المواقع الإلكترونية.\n\n            أتميز بقدرتي على تحويل الأفكار إلى مواقع واقعية تجمع بين الجاذبية البصرية وسهولة الاستخدام. أستخدم أحدث تقنيات الويب مثل HTML، CSS، JavaScript، Bootstrap ، Wordpress وأحرص على تطبيق مبادئ تصميم تجربة المستخدم (UX/UI) لخلق مواقع تفاعلية ومتناسبة مع جميع الأجهزة.\n            \n            أسعى دائمًا لتقديم حلول رقمية مبتكرة، سواء من خلال مواقع أعمال، أو متاجر إلكترونية، أو تطبيقات ويب تفاعلية، مع التركيز على التفاصيل، والجودة، ورضا العميل.          ",
     "about-187": "إبداعي",
@@ -784,7 +784,7 @@
     "about-252": "https://wa.me/201027888008",
     "about-253": "© 2025 زياد حجاجي. جميع الحقوق محفوظة.",
     "projects-254": "Projects | Ziad Hagagy",
-    "projects-255": "./img/ziad.png",
+    "projects-255": "./img/favicon.png",
     "projects-256": "index.html",
     "projects-257": "Ziad Hagagy",
     "projects-258": "index.html",
@@ -882,7 +882,7 @@
     "projects-350": "https://wa.me/201027888008",
     "projects-351": "© 2025 زياد حجاجي. جميع الحقوق محفوظة.",
     "services-352": "Services | Ziad Hagagy ",
-    "services-353": "./img/ziad.png",
+    "services-353": "./img/favicon.png",
     "services-354": "index.html",
     "services-355": "Ziad Hagagy",
     "services-356": "index.html",
@@ -916,7 +916,7 @@
     "services-384": "\n            اطلب خدمتك الآن\n          ",
     "services-385": "projects.html",
     "services-386": "\n            اكتشف أعمالي\n            ",
-    "services-387": "./img/ziad.jpg",
+    "services-387": "./img/ziad.webp",
     "services-388": "صورة زياد حجاجي",
     "services-389": "https://www.linkedin.com/in/ziad-hagagy/",
     "services-390": "https://www.facebook.com/ZiadHassaann",
@@ -998,7 +998,7 @@
     "services-475": "https://wa.me/201027888008",
     "services-476": "© 2025 زياد حجاجي. جميع الحقوق محفوظة.",
     "contact-477": "Contact | Ziad Hagagy",
-    "contact-478": "./img/ziad.png",
+    "contact-478": "./img/favicon.png",
     "contact-479": "index.html",
     "contact-480": "Ziad Hagagy",
     "contact-481": "index.html",
@@ -1081,7 +1081,7 @@
     "contact-558": "https://wa.me/201027888008",
     "contact-559": "© 2025 زياد حجاجي. جميع الحقوق محفوظة.",
     "evaluation-560": " Evaluation | Ziad Hagagy",
-    "evaluation-561": "./img/ziad.png",
+    "evaluation-561": "./img/favicon.png",
     "evaluation-562": "index.html",
     "evaluation-563": "Ziad Hagagy",
     "evaluation-564": "index.html",
@@ -1148,17 +1148,17 @@
     "evaluation-625": "https://www.facebook.com/ZiadHassaann",
     "evaluation-626": "https://wa.me/201027888008",
     "evaluation-627": "© 2025 زياد حجاجي. جميع الحقوق محفوظة.",
-    "index-seo-description": "",
+    "index-seo-description": "زياد حجاجي، مطور واجهات أمامية ومصمم مواقع، تعرف على خدماتي ومشروعاتي.",
     "index-seo-keywords": "",
-    "about-seo-description": "",
+    "about-seo-description": "تعرف على خبرات زياد حجاجي ومهاراته في تطوير المواقع.",
     "about-seo-keywords": "",
-    "projects-seo-description": "",
+    "projects-seo-description": "استكشف مشروعات زياد حجاجي في تصميم وتطوير المواقع والحلول الرقمية.",
     "projects-seo-keywords": "",
-    "services-seo-description": "",
+    "services-seo-description": "خدمات تطوير وتصميم المواقع والحلول الرقمية من زياد حجاجي.",
     "services-seo-keywords": "",
-    "contact-seo-description": "",
+    "contact-seo-description": "تواصل مع زياد حجاجي للاستفسار عن خدمات تصميم وتطوير المواقع.",
     "contact-seo-keywords": "",
-    "evaluation-seo-description": "",
+    "evaluation-seo-description": "شارك تقييمك لخدمات زياد حجاجي واطلع على تقييمات العملاء المنشورة.",
     "evaluation-seo-keywords": ""
   },
   "typed": {
@@ -1193,41 +1193,42 @@
     "whatsapp": "201027888008"
   },
   "media": [
-    "Landing/img/1/1.png",
-    "Landing/img/1/11.png",
-    "Landing/img/1/2.png",
-    "Landing/img/1/3.png",
-    "Landing/img/1/4.png",
-    "Landing/img/1/5.png",
-    "Landing/img/2/1.png",
-    "Landing/img/2/2.png",
-    "Landing/img/2/3.png",
-    "Landing/img/2/4.png",
-    "Landing/img/2/5.png",
-    "Landing/img/3/1.png",
-    "Landing/img/3/2.png",
-    "Landing/img/3/3.png",
-    "Landing/img/3/4.png",
-    "Landing/img/3/5.png",
-    "Landing/img/3/6.png",
-    "Landing/img/3/7.png",
-    "Landing/img/3/8.png",
-    "Landing/img/3/9.png",
-    "Landing/img/5/1.png",
-    "Landing/img/5/2.png",
-    "Landing/img/5/3.png",
-    "Landing/img/5/4.png",
-    "Landing/img/5/5.png",
-    "Landing/img/6/1.png",
-    "Landing/img/6/2.png",
-    "img/pr1.png",
-    "img/pr2.png",
-    "img/pr3.png",
-    "img/pr4.png",
-    "img/pr5.png",
-    "img/pr6.png",
-    "img/ziad.jpg",
-    "img/ziad.png"
+    "Landing/img/1/1.webp",
+    "Landing/img/1/11.webp",
+    "Landing/img/1/2.webp",
+    "Landing/img/1/3.webp",
+    "Landing/img/1/4.webp",
+    "Landing/img/1/5.webp",
+    "Landing/img/2/1.webp",
+    "Landing/img/2/2.webp",
+    "Landing/img/2/3.webp",
+    "Landing/img/2/4.webp",
+    "Landing/img/2/5.webp",
+    "Landing/img/3/1.webp",
+    "Landing/img/3/2.webp",
+    "Landing/img/3/3.webp",
+    "Landing/img/3/4.webp",
+    "Landing/img/3/5.webp",
+    "Landing/img/3/6.webp",
+    "Landing/img/3/7.webp",
+    "Landing/img/3/8.webp",
+    "Landing/img/3/9.webp",
+    "Landing/img/5/1.webp",
+    "Landing/img/5/2.webp",
+    "Landing/img/5/3.webp",
+    "Landing/img/5/4.webp",
+    "Landing/img/5/5.webp",
+    "Landing/img/6/1.webp",
+    "Landing/img/6/2.webp",
+    "img/pr1.webp",
+    "img/pr2.webp",
+    "img/pr3.webp",
+    "img/pr4.webp",
+    "img/pr5.webp",
+    "img/pr6.webp",
+    "img/ziad.webp",
+    "img/ziad.png",
+    "img/ziad-logo.webp"
   ],
   "sections": {
     "index.html": {
@@ -1315,5 +1316,6 @@
         "quote": "\"مهارات زياد في تطوير الواجهات جعلت مشروعي مميزًا. أنصح به بشدة!\""
       }
     ]
-  }
+  },
+  "ratings": []
 }
