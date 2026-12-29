@@ -54,6 +54,24 @@
           }
         }
       }
+    },
+    "adminRead": {
+      ".validate": "newData.hasChildren()",
+      "messages": {
+        "$name": {
+          "legacy": {
+            ".validate": "newData.val() === true"
+          },
+          "submissions": {
+            "$id": {
+              ".validate": "newData.val() === true"
+            }
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
     }
   }
 }

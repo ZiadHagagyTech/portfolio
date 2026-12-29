@@ -56,7 +56,7 @@
   if(featured&&Array.isArray(data.projects)&&featured.firstElementChild){
     const template=featured.firstElementChild.cloneNode(true);featured.replaceChildren();
     data.projects.filter(x=>x.published!==false&&x.featured).sort((a,b)=>a.featuredOrder-b.featuredOrder).forEach(x=>{
-      const card=template.cloneNode(true),img=card.querySelector('img'),url=safe(x.image,'image');if(url)img.src=url;else img.removeAttribute('src');img.alt=x.title;card.querySelector('h3').textContent=x.title;card.querySelector('p').textContent=x.description;featured.append(card);
+      const card=template.cloneNode(true),img=card.querySelector('img'),url=safe(x.image,'image');if(url)img.src=url;else img.removeAttribute('src');img.alt=x.title;window.frameProjectImage?.(img);card.querySelector('h3').textContent=x.title;card.querySelector('p').textContent=x.description;featured.append(card);
     });
   }
   const reviews=get('reviews');

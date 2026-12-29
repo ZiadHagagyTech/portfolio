@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Typed.js
   if (document.querySelector('#typed-text') && typeof Typed !== 'undefined') {
-    new Typed('#typed-text', {
+    new Typed('#typed-text', {contentType: 'null',
       strings: window.PORTFOLIO_CONTENT?.typed?.["projects.html"] || ['Frontend Developer', 'Web Designer', 'WordPress Developer', 'Digital Solutions Creator'],
       typeSpeed: 50,
       backSpeed: 30,
@@ -95,7 +95,7 @@ document.addEventListener('DOMContentLoaded', () => {
         img.removeAttribute('src');
         const imageURL = project.image && (window.CMS_SAFE_URL?.(project.image, 'image') || safeURL(project.image));
         if (imageURL) img.src = imageURL;
-        img.alt = project.title || '';
+        img.alt = project.title || '';window.frameProjectImage?.(img);
         card.querySelector('h3').textContent = project.title || '';
         card.querySelector('div > p').textContent = project.description || '';
         const link = card.querySelector('a');

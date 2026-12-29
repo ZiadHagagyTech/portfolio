@@ -115,7 +115,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Typed.js
   if (document.querySelector('#typed-text') && typeof Typed !== 'undefined') {
-    new Typed('#typed-text', {
+    new Typed('#typed-text', {contentType: 'null',
       strings: window.PORTFOLIO_CONTENT?.typed?.["about.html"] || ['Frontend Developer', 'UI/UX Designer', 'Digital Innovator'],
       typeSpeed: 50,
       backSpeed: 30,

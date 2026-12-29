@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Typed.js
   if (document.querySelector('#typed-text') && typeof Typed !== 'undefined') {
-    new Typed('#typed-text', {
+    new Typed('#typed-text', {contentType: 'null',
       strings: window.PORTFOLIO_CONTENT?.typed?.["services.html"] || ['Frontend Developer', 'Web Designer', 'WordPress Developer', 'Digital Solutions Creator'],
       typeSpeed: 60,
       backSpeed: 30,

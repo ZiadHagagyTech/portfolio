@@ -1,23 +1,23 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://www.gstatic.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://portfolio-cms.ziad-hagagy-tech.workers.dev https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://firebaseappcheck.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.googleapis.com https://www.gstatic.com https://www.google.com/recaptcha/ https://www.recaptcha.net/recaptcha/; frame-src 'self' https://ziad-hagagy---portfolio.firebaseapp.com https://www.google.com https://www.recaptcha.net; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self' blob:">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-cms-title="contact-477">Contact | Ziad Hagagy</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="assets/tailwind.css">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
   <!-- GSAP, Typed.js, Particles.js, and Vanilla Tilt -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.0/dist/vanilla-tilt.min.js"></script>
+  <script defer src="assets/vendor/gsap.min.js"></script>
+  <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script defer src="assets/vendor/typed.min.js"></script>
+  <script defer src="assets/vendor/particles.js"></script>
+  <script defer src="assets/vendor/vanilla-tilt.min.js"></script>
   <!-- Firebase SDK -->
   <!-- EmailJS SDK -->
-  <link rel="icon" href="./img/ziad.png" type="image/png" data-cms-href="contact-478">
+  <link rel="icon" href="./img/favicon.png" type="image/png" data-cms-href="contact-478">
   <link rel="stylesheet" href="about.css">
-<script src="data/cms-data.js"></script><meta name="description" content="" data-cms-content="contact-seo-description"><meta name="keywords" content="" data-cms-content="contact-seo-keywords"></head>
+<script defer src="data/cms-data.js"></script><meta name="description" content="" data-cms-content="contact-seo-description"><meta name="keywords" content="" data-cms-content="contact-seo-keywords"><link rel="stylesheet" href="assets/form-security.css"><link rel="stylesheet" href="assets/accessibility.css"></head>
 <body class="bg-gray-950 text-white dark-mode" data-theme="dark">
   <!-- Navbar -->
   <nav class="navbar fixed top-0 left-0 w-full z-40 py-4 bg-gray-950 bg-opacity-80 backdrop-blur-md transition-all duration-300">
@@ -33,11 +33,11 @@
         <li><a href="contact.html" class="nav-link text-blue-500 hover:text-blue-500 transition-all duration-300 relative font-bold" data-cms-href="contact-489"><!--cms:contact-490-->التواصل</a></li>
         <li><a href="evaluation.html" class="nav-link text-white hover:text-blue-500 transition-all duration-300 relative" data-cms-href="contact-491"><!--cms:contact-492-->التقييم</a></li>
       </ul>
-      <button class="hamburger lg:hidden text-white focus:outline-none">
+      <button class="hamburger lg:hidden text-white focus:outline-none" aria-label="فتح القائمة">
         <i class="fas fa-bars text-2xl"></i>
       </button>
       <div class="mobile-menu fixed top-0 right-0 w-full sm:w-3/4 h-full bg-gray-900 p-8 transform translate-x-full transition-transform duration-500 lg:hidden z-50">
-        <button class="close-menu text-white focus:outline-none mb-8">
+        <button class="close-menu text-white focus:outline-none mb-8" aria-label="إغلاق القائمة">
           <i class="fas fa-times text-2xl"></i>
         </button>
         <ul class="flex flex-col space-y-6 bg-gray-700 p-4 rounded-lg"> <!-- اللون الرمادي هنا -->
@@ -68,10 +68,10 @@
     </div>
     <!-- Social Icons -->
     <div class="fixed right-4 top-1/2 transform -translate-y-1/2 flex flex-col space-y-4 z-20">
-      <a href="https://www.linkedin.com/in/ziad-hagagy/" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="contact-510">
+      <a href="https://www.linkedin.com/in/ziad-hagagy/" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="contact-510" aria-label="LinkedIn">
         <i class="fab fa-linkedin text-2xl"></i>
       </a>
-      <a href="https://www.facebook.com/ZiadHassaann" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="contact-511">
+      <a href="https://www.facebook.com/ZiadHassaann" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="contact-511" aria-label="Facebook">
         <i class="fa-brands fa-facebook text-2xl"></i>
       </a>
       <a href="tel:+201027888008" class="social-icon text-gray-400 hover:text-blue-500 transition-all duration-300" data-cms-href="contact-512">
@@ -88,7 +88,7 @@
         املأ النموذج أدناه وسأتواصل معك في أقرب وقت ممكن.
       </p>
       <div class="bg-gray-800 p-8 rounded-xl shadow-lg hover:shadow-blue-500/50 transition-all duration-300 tilt-card max-w-3xl mx-auto">
-        <form onsubmit="return false;" id="contactForm" class="space-y-6">
+        <form id="contactForm" class="space-y-6"><div class="spam-trap" aria-hidden="true"><label>اترك هذا الحقل فارغًا<input name="website_confirmation" tabindex="-1" autocomplete="off"></label></div>
           <div class="flex flex-col">
             <label for="name" class="text-gray-300 mb-2"><!--cms:contact-515-->الاسم</label>
             <input type="text" id="name" name="name" class="bg-gray-700 text-white p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300" required>
@@ -135,9 +135,9 @@
           <i class="fas fa-globe text-5xl text-blue-500 mb-4 pulse-icon"></i>
           <h3 class="text-xl font-semibold text-white mb-2"><!--cms:contact-528-->وسائل التواصل</h3>
           <div class="flex justify-center space-x-4 space-x-reverse">
-            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-529"><i class="fab fa-linkedin text-2xl"></i></a>
-            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-530"><i class="fa-brands fa-facebook text-2xl"></i></a>
-            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-531"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-529" aria-label="LinkedIn"><i class="fab fa-linkedin text-2xl"></i></a>
+            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-530" aria-label="Facebook"><i class="fa-brands fa-facebook text-2xl"></i></a>
+            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-531" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
           </div>
         </div>
       </div>
@@ -181,290 +181,24 @@
           <p class="text-gray-400 mb-2"><!--cms:contact-550-->البريد: <a href="mailto:ziad.hagagy.tech@gmail.com" class="text-blue-500 hover:underline" data-cms-href="contact-551"><!--cms:contact-552-->ziad.hagagy.tech@gmail.com</a></p>
           <p class="text-gray-400 mb-4"><!--cms:contact-553-->الهاتف: <a href="tel:+201027888008" class="text-blue-500 hover:underline" data-cms-href="contact-554"><!--cms:contact-555-->+201027888008</a></p>
           <div class="flex justify-center md:justify-start space-x-4 space-x-reverse">
-            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-556"><i class="fab fa-linkedin text-2xl"></i></a>
-            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-557"><i class="fa-brands fa-facebook text-2xl"></i></a>
-            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-558"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
+            <a href="https://www.linkedin.com/in/ziad-hagagy/" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-556" aria-label="LinkedIn"><i class="fab fa-linkedin text-2xl"></i></a>
+            <a href="https://www.facebook.com/ZiadHassaann" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-557" aria-label="Facebook"><i class="fa-brands fa-facebook text-2xl"></i></a>
+            <a href="https://wa.me/201027888008" class="text-gray-400 hover:text-blue-500" data-cms-href="contact-558" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-2xl"></i></a>
           </div>
         </div>
       </div>
       <div class="mt-8 text-center text-gray-400">
         <p><!--cms:contact-559-->© 2025 زياد حجاجي. جميع الحقوق محفوظة.</p>
       </div>
-      <button class="back-to-top fixed bottom-4 left-4 bg-blue-500 text-white p-3 rounded-full hover:bg-blue-600 transition-all duration-300 hidden">
+      <button class="back-to-top fixed bottom-4 left-4 bg-blue-500 text-white p-3 rounded-full hover:bg-blue-600 transition-all duration-300 hidden" aria-label="العودة لأعلى الصفحة">
         <i class="fas fa-arrow-up"></i>
       </button>
     </div>
   </footer>
 
-  <script src="cms-render.js"></script><script>
-    document.addEventListener('DOMContentLoaded', () => {
-      // Theme Toggle
-      const themeToggle = document.querySelector('.theme-toggle');
-      const themeToggleMobile = document.querySelector('.theme-toggle-mobile');
-      const body = document.body;
-
-      if (themeToggle && themeToggleMobile) {
-        const toggleTheme = () => {
-          if (body.dataset.theme === 'dark') {
-            body.dataset.theme = 'light';
-            themeToggle.querySelector('i').classList.replace('fa-moon', 'fa-sun');
-            themeToggleMobile.querySelector('i').classList.replace('fa-moon', 'fa-sun');
-          } else {
-            body.dataset.theme = 'dark';
-            themeToggle.querySelector('i').classList.replace('fa-sun', 'fa-moon');
-            themeToggleMobile.querySelector('i').classList.replace('fa-sun', 'fa-moon');
-          }
-        };
-
-        themeToggle.addEventListener('click', toggleTheme);
-        themeToggleMobile.addEventListener('click', toggleTheme);
-      }
-
-      // Mobile Menu
-      const hamburger = document.querySelector('.hamburger');
-      const mobileMenu = document.querySelector('.mobile-menu');
-      const closeMenu = document.querySelector('.close-menu');
-
-      if (hamburger && mobileMenu && closeMenu) {
-        hamburger.addEventListener('click', () => {
-          mobileMenu.classList.add('active');
-          mobileMenu.classList.remove('translate-x-full');
-        });
-
-        closeMenu.addEventListener('click', () => {
-          mobileMenu.classList.remove('active');
-          mobileMenu.classList.add('translate-x-full');
-        });
-      }
-
-      // Navbar Scroll Effect
-      const navbar = document.querySelector('.navbar');
-      if (navbar) {
-        window.addEventListener('scroll', () => {
-          if (window.scrollY > 50) {
-            navbar.classList.add('scrolled');
-          } else {
-            navbar.classList.remove('scrolled');
-          }
-        });
-      }
-
-      // Particles.js
-      if (document.getElementById('particles-js') && typeof particlesJS !== 'undefined') {
-        particlesJS('particles-js', {
-          particles: {
-            number: { value: 100, density: { enable: true, value_area: 800 } },
-            color: { value: '#3b82f6' },
-            shape: { type: 'circle' },
-            opacity: { value: 0.5, random: true },
-            size: { value: 3, random: true },
-            line_linked: { enable: true, distance: 150, color: '#3b82f6', opacity: 0.4, width: 1 },
-            move: { enable: true, speed: 2, direction: 'none', random: false, straight: false, out_mode: 'out', bounce: false }
-          },
-          interactivity: {
-            detect_on: 'canvas',
-            events: { onhover: { enable: true, mode: 'grab' }, onclick: { enable: true, mode: 'push' }, resize: true },
-            modes: { grab: { distance: 140, line_linked: { opacity: 1 } }, push: { particles_nb: 4 } }
-          },
-          retina_detect: true
-        });
-      }
-
-      // GSAP Animations
-      if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-        gsap.registerPlugin(ScrollTrigger);
-
-        document.querySelectorAll('.animate-slide-in').forEach((element) => {
-          gsap.from(element, {
-            opacity: 0,
-            y: 50,
-            duration: 1,
-            ease: 'power3.out',
-            scrollTrigger: {
-              trigger: element,
-              start: 'top 80%',
-              toggleActions: 'play none none none'
-            }
-          });
-        });
-      }
-
-      // Vanilla Tilt
-      if (typeof VanillaTilt !== 'undefined') {
-        VanillaTilt.init(document.querySelectorAll('.tilt-card'), {
-          max: 10,
-          speed: 400,
-          perspective: 1000
-        });
-      }
-
-      // Skill Progress Animation
-      if (typeof gsap !== 'undefined') {
-        document.querySelectorAll('.skill-progress').forEach((progress) => {
-          gsap.to(progress, {
-            width: `${progress.dataset.progress}%`,
-            duration: 1.5,
-            ease: 'power3.out',
-            scrollTrigger: {
-              trigger: progress,
-              start: 'top 80%',
-              toggleActions: 'play none none none'
-            }
-          });
-        });
-      }
-
-      // Typed.js
-      if (document.querySelector('#typed-text') && typeof Typed !== 'undefined') {
-        new Typed('#typed-text', {
-          strings: window.PORTFOLIO_CONTENT?.typed?.['contact.html'] || ['Frontend Developer', 'UI/UX Designer', 'Digital Innovator'],
-          typeSpeed: 50,
-          backSpeed: 30,
-          backDelay: 1000,
-          loop: true
-        });
-      }
-
-      // Back to Top Button
-      const backToTop = document.querySelector('.back-to-top');
-      if (backToTop) {
-        window.addEventListener('scroll', () => {
-          if (window.scrollY > 300) {
-            backToTop.classList.remove('hidden');
-            backToTop.classList.add('show');
-          } else {
-            backToTop.classList.remove('show');
-            backToTop.classList.add('hidden');
-          }
-        });
-
-        backToTop.addEventListener('click', () => {
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-      }
-    });
-</script>
+  <script defer src="cms-render.js"></script><script defer src="assets/page-scripts/contact-1.js"></script>
 
 <!-- Firebase Integration Script -->
-<script type="module">
-    
-    
-
-    // Your web app's Firebase configuration
-    const firebaseConfig = {
-      apiKey: "AIzaSyCXSRLlvybesZPaGl_nO1Sid4k5-vvL4No",
-      authDomain: "ziad-hagagy---portfolio.firebaseapp.com",
-      databaseURL: "https://ziad-hagagy---portfolio-default-rtdb.firebaseio.com",
-      projectId: "ziad-hagagy---portfolio",
-      storageBucket: "ziad-hagagy---portfolio.firebasestorage.app",
-      messagingSenderId: "625251326898",
-      appId: "1:625251326898:web:0315aa72da7612e10562ab"
-    };
-
-    // Initialize Firebase
-    
-    function cairoDateKey(date) {
-      const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {
-        timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit',
-        hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23'
-      }).formatToParts(date).map(part => [part.type, part.value]));
-      return `${parts.year}-${parts.month}-${parts.day} ${parts.hour}:${parts.minute}:${parts.second}`;
-    }
-
-    async function saveRecord(path, payload) {
-      const name = payload.name.normalize('NFC').replace(/\s+/g, ' ').trim();
-      if (!name || name.length > 120 || /[.$#\[\]/\u0000-\u001F\u007F]/.test(name)) {
-        throw new Error('INVALID_NAME_KEY');
-      }
-      // The key is the submission time in Cairo; a numeric suffix is only used
-      // if another record already occupies the same second.
-      const dateKey = cairoDateKey(new Date());
-      const body = JSON.stringify({...payload, name, sentAt: {'.sv': 'timestamp'}});
-      const signal = AbortSignal.timeout(15000);
-      for (let attempt = 1; attempt <= 5; attempt++) {
-        const key = attempt === 1 ? dateKey : `${dateKey} (${attempt})`;
-        const url = `${firebaseConfig.databaseURL}/${path}/${encodeURIComponent(name)}/submissions/${encodeURIComponent(key)}.json`;
-        const response = await fetch(url, {
-          method: 'PUT', headers: {'Content-Type': 'application/json'}, body, signal
-        });
-        if (response.ok) return response.json();
-        // The create-only rule also rejects occupied keys. Retry only after
-        // a definite permission rejection, never after timeout/network failure.
-        if (![401, 403].includes(response.status) || attempt === 5) {
-          throw new Error(`Firebase HTTP ${response.status}`);
-        }
-      }
-    }
-
-    // Handle form submission
-    const contactForm = document.getElementById('contactForm');
-    if (contactForm) {
-      contactForm.addEventListener('submit', async (e) => {
-        e.preventDefault();
-
-        // Get form values
-        let name = document.getElementById('name').value.trim();
-        const phone = document.getElementById('phone').value.trim();
-        const email = document.getElementById('email').value || 'غير متوفر';
-        const message = document.getElementById('message').value.trim();
-
-        // Validation for name (must be at least three words)
-        const nameParts = name.split(/\s+/).filter(part => part.length > 0); // Split by whitespace and remove empty parts
-        if (nameParts.length < 3) {
-          alert('يرجى إدخال الاسم ثلاثيًا على الأقل.');
-          return;
-        }
-
-        // Validation for phone number (must not exceed 11 digits)
-        const phoneDigits = phone.replace(/\D/g, ''); // Remove non-digits
-        if (!/^01[0125]\d{8}$/.test(phoneDigits) || phoneDigits !== phone) {
-          alert('يرجى إدخال رقم هاتف محمول مصري صحيح من 11 رقمًا.');
-          return;
-        }
-
-        if (name.length > 120 || !message || message.length > 4000) { alert('يرجى التحقق من طول الاسم والنص.'); return; }
-        const submitButton = e.currentTarget.querySelector('button[type="submit"]');
-        if (submitButton.disabled) return;
-        submitButton.disabled = true;
-        try {
-          await saveRecord("messages", {
-            name,
-            phone,
-            email,
-            message
-          });
-
-          // Show success message
-          alert('تم إرسال الرسالة إلى قاعدة البيانات بنجاح! سيتم توجيهك إلى واتساب الآن للتواصل المباشر.');
-
-          // Generate WhatsApp link and redirect
-          const whatsappNumber = window.PORTFOLIO_CONTENT?.settings?.whatsapp || "201027888008"; // استبدل هذا برقمك
-          const whatsappMessage = `مستخدم جديد:\nالاسم: ${name}\nرقم الهاتف: ${phone}\nالبريد الإلكتروني: ${email}\nالرسالة: ${message}`;
-          const encodedMessage = encodeURIComponent(whatsappMessage);
-          const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
-
-          // Redirect to WhatsApp
-          window.location.href = whatsappUrl;
-
-          // Reset the form
-          contactForm.reset();
-        } catch (error) {
-          // Show error message
-          alert(error.message === 'INVALID_NAME_KEY' ? 'يرجى كتابة الاسم دون الرموز الخاصة مثل النقطة أو الشرطة المائلة.' : 'تعذر تأكيد إرسال الرسالة. يرجى المحاولة مرة أخرى بعد التحقق من الاتصال.');
-          console.error('Error saving to Firebase:', error);
-        } finally {
-          submitButton.disabled = false;
-        }
-      });
-    }
-
-
-
-    // تعطيل الزر الأيمن
-
-
-// تعطيل اختصارات F12 و Ctrl+Shift+I و Ctrl+Shift+J و Ctrl+U
-
-</script>
+<script type="module" src="assets/page-scripts/contact-2.js"></script>
 </body>
 </html>
