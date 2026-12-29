@@ -386,16 +386,16 @@
   ],
   "categories": [
     {
+      "id": "administration",
+      "label": "أنظمة إدارة الأعمال"
+    },
+    {
       "id": "frontend",
       "label": "متاجر إلكترونية"
     },
     {
       "id": "Graduation projects",
       "label": "مشاريع تخرج"
-    },
-    {
-      "id": "administration",
-      "label": "أنظمة إدارة الأعمال"
     },
     {
       "id": "performance",
